@@ -25,12 +25,12 @@ The Padding type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain/padding/clone/) | Gets a copy of this object. |
+| [clone](/signature/python-net/groupdocs.signature.domain/padding/clone/) | Returns a copy of this object. |
 
 ### Properties
 | Property | Description |
 | :- | :- |
-| [all](/signature/python-net/groupdocs.signature.domain/padding/all/) | The padding value for all edges. |
+| [all](/signature/python-net/groupdocs.signature.domain/padding/all/) | The padding value applied to all edges. |
 | [bottom](/signature/python-net/groupdocs.signature.domain/padding/bottom/) | The padding value for the bottom edge. |
 | [horizontal](/signature/python-net/groupdocs.signature.domain/padding/horizontal/) | The combined padding for the right and left edges. |
 | [left](/signature/python-net/groupdocs.signature.domain/padding/left/) | The padding value for the left edge. |

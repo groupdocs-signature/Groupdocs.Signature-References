@@ -1,7 +1,7 @@
 ---
 title: amount property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The payment amount."
+description: "The payment amount, with valid values between 0.01 and 999,999,999.99."
 type: docs
 url: /python-net/groupdocs.signature.domain.extensions/swissqr/amount/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2020
 
 ## amount property
 
-The payment amount. Valid values are between 0.01 and 999,999,999.99.
+The payment amount, with valid values between 0.01 and 999,999,999.99.
 
 ### Definition:
 ```python

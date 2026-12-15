@@ -24,5 +24,13 @@ def add(self, signature):
 | :- | :- | :- |
 | signature | `MetadataSignature` | Metadata signature to be added to collection. |
 
+### Aliases
+
+These names call `add` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_metadata_signature` | `add_metadata_signature(signature)` |
+
 ### See Also
 * class [`MetadataSignatureCollection`](/signature/python-net/groupdocs.signature.domain/metadatasignaturecollection/)

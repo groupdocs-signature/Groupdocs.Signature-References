@@ -5,7 +5,7 @@ description: "ReleaseDocPageStream.invoke method — GroupDocs.Signature for Pyt
 type: docs
 url: /python-net/groupdocs.signature.options/releasedocpagestream/invoke/
 is_root: false
-weight: 1070
+weight: 1030
 ---
 
 
@@ -20,6 +20,16 @@ def invoke(self, page_data, page_stream):
 | :- | :- | :- |
 | page_data | `PreviewPageData` |  |
 | page_stream | `io.RawIOBase` |  |
+
+### Aliases
+
+These names call `invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `invoke_preview_page_data` | `invoke_preview_page_data(page_data, page_stream)` |
+| `invoke_stream` | `invoke_stream(page_data, page_stream)` |
+| `invoke_streams` | `invoke_streams(page_data, page_stream)` |
 
 ### See Also
 * class [`ReleaseDocPageStream`](/signature/python-net/groupdocs.signature.options/releasedocpagestream/)

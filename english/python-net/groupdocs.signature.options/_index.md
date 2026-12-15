@@ -1,7 +1,7 @@
 ---
 title: groupdocs.signature.options
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Option classes for configuring conversions and operations."
+description: "Option classes that configure the API's operations."
 type: docs
 url: /python-net/groupdocs.signature.options/
 is_root: false
@@ -9,7 +9,7 @@ weight: 50
 ---
 
 
-Option classes for configuring conversions and operations.
+Option classes that configure the API's operations.
 
 ### Classes
 | Class | Description |
@@ -25,7 +25,7 @@ Option classes for configuring conversions and operations.
 | [`DicomSaveOptions`](/signature/python-net/groupdocs.signature.options/dicomsaveoptions/) | Represents save options for DICOM image documents. |
 | [`DicomXmpEntry`](/signature/python-net/groupdocs.signature.options/dicomxmpentry/) | Represents an entry of XMP data for DICOM images (.dcm). |
 | [`DigitalSearchOptions`](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/) | Represents search options for Digital signatures. |
-| [`DigitalSignOptions`](/signature/python-net/groupdocs.signature.options/digitalsignoptions/) | Represents the digital signature options. |
+| [`DigitalSignOptions`](/signature/python-net/groupdocs.signature.options/digitalsignoptions/) | Represents the Digital signature options. |
 | [`DigitalVerifyOptions`](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/) | Keeps options to verify a document's digital signature. |
 | [`ExportImageSaveOptions`](/signature/python-net/groupdocs.signature.options/exportimagesaveoptions/) | Represents save options for exporting documents to image. |
 | [`FormFieldSearchOptions`](/signature/python-net/groupdocs.signature.options/formfieldsearchoptions/) | Represents search options for Form-field signatures. |
@@ -38,7 +38,7 @@ Option classes for configuring conversions and operations.
 | [`ImageSearchOptions`](/signature/python-net/groupdocs.signature.options/imagesearchoptions/) | Represents search options for Image signatures. |
 | [`ImageSignOptions`](/signature/python-net/groupdocs.signature.options/imagesignoptions/) | Represents the Image signature options. |
 | [`JpegSaveOptions`](/signature/python-net/groupdocs.signature.options/jpegsaveoptions/) | Represents JPEG save options for image documents. |
-| [`LoadOptions`](/signature/python-net/groupdocs.signature.options/loadoptions/) | The LoadOptions class allows specifying additional options (such as password) when opening a document to sign. |
+| [`LoadOptions`](/signature/python-net/groupdocs.signature.options/loadoptions/) | Allows specifying additional options (such as password) when opening a document to sign. |
 | [`MetadataSearchOptions`](/signature/python-net/groupdocs.signature.options/metadatasearchoptions/) | Represents search options for Metadata signatures. |
 | [`MetadataSignOptions`](/signature/python-net/groupdocs.signature.options/metadatasignoptions/) | Represents Metadata signature options. |
 | [`PagesSetup`](/signature/python-net/groupdocs.signature.options/pagessetup/) | Describes special document pages to work with. |
@@ -48,7 +48,7 @@ Option classes for configuring conversions and operations.
 | [`PngSaveOptions`](/signature/python-net/groupdocs.signature.options/pngsaveoptions/) | The PNG save options for image documents. |
 | [`PresentationSaveOptions`](/signature/python-net/groupdocs.signature.options/presentationsaveoptions/) | Represents save options for presentation documents. |
 | [`PreviewOptions`](/signature/python-net/groupdocs.signature.options/previewoptions/) | Represents document preview options. |
-| [`PreviewPageData`](/signature/python-net/groupdocs.signature.options/previewpagedata/) | Contains data about document page to be saved as preview image. |
+| [`PreviewPageData`](/signature/python-net/groupdocs.signature.options/previewpagedata/) | The class contains data about a document page to be saved as a preview image. |
 | [`PreviewSignatureOptions`](/signature/python-net/groupdocs.signature.options/previewsignatureoptions/) | Represents signature preview options. |
 | [`QrCodeSearchOptions`](/signature/python-net/groupdocs.signature.options/qrcodesearchoptions/) | Represents search options for QR-Code signatures. |
 | [`QrCodeSignOptions`](/signature/python-net/groupdocs.signature.options/qrcodesignoptions/) | Represents the QR-Code signature options. |
@@ -63,7 +63,7 @@ Option classes for configuring conversions and operations.
 | [`StampSignOptions`](/signature/python-net/groupdocs.signature.options/stampsignoptions/) | Represents the Stamp signature options. |
 | [`TextSearchOptions`](/signature/python-net/groupdocs.signature.options/textsearchoptions/) | Represents search options for Text signatures. |
 | [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/) | Represents the Text signature options. |
-| [`TextVerifyOptions`](/signature/python-net/groupdocs.signature.options/textverifyoptions/) | Keeps options to verify document Text signature. |
+| [`TextVerifyOptions`](/signature/python-net/groupdocs.signature.options/textverifyoptions/) | Keeps options to verify a document's text signature. |
 | [`TiffSaveOptions`](/signature/python-net/groupdocs.signature.options/tiffsaveoptions/) | Represents Tiff save options for image documents. |
 | [`VerifyExtensions`](/signature/python-net/groupdocs.signature.options/verifyextensions/) | Keeps additional verification options for alternative implementations of signature on a document page. |
 | [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/) | Keeps options to verify a document. |

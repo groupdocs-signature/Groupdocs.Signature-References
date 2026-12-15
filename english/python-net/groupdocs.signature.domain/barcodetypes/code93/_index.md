@@ -5,7 +5,7 @@ description: "Code93 Barcode Type object."
 type: docs
 url: /python-net/groupdocs.signature.domain/barcodetypes/code93/
 is_root: false
-weight: 3710
+weight: 3720
 ---
 
 

@@ -14,8 +14,7 @@ weight: 570
 Represents the Stamp signature options.
 
 Learn more:
-- Basic usage of creating Stamp electronic signature by GroupDocs.Signature: How to eSign document with Stamp signature (https://docs.groupdocs.com/display/signaturenet/eSign+document+with+Stamp+signature)
-- Advanced usage of settings of Stamp electronic signature with GroupDocs.Signature: Advanced usage to eSign document with Stamp signature and additional settings (https://docs.groupdocs.com/display/signaturenet/Sign+document+with+Stamp+signature+-+advanced)
+- Basic usage of creating Stamp electronic signature by GroupDocs.Signature: How to eSign document with Stamp signature (https://docs.groupdocs.com/signature/python-net/esign-document-with-stamp-signature/)
 
 The StampSignOptions type exposes the following members:
 
@@ -72,16 +71,20 @@ The StampSignOptions type exposes the following members:
 
 ```python
 from groupdocs.signature import Signature
+from groupdocs.signature.domain import StampLine
 from groupdocs.signature.options import StampSignOptions
 
 with Signature("sample.docx") as signature:
     options = StampSignOptions()
+    line = StampLine()
+    line.text = "APPROVED"
+    options.outer_lines.append(line)
     options.left = 380
     options.top = 520
     options.width = 160
     options.height = 160
-    # configure additional stamp options as needed
-    signature.sign(options)
+    result = signature.sign("signed.docx", options)
+    print(f"Stamps added: {len(result.succeeded)}")
 ```
 
 ### See Also

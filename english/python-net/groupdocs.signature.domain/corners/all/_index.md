@@ -11,7 +11,7 @@ weight: 2010
 
 ## all property
 
-The value for all corners. Changing any individual corner (e.g., top right) sets this property to 0.
+The value for all corners. Changing any partial corner, such as the top right, sets this property to 0.
 
 ### Definition:
 ```python

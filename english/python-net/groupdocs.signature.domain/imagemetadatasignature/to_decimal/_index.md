@@ -5,7 +5,7 @@ description: "Converts to Decimal."
 type: docs
 url: /python-net/groupdocs.signature.domain/imagemetadatasignature/to_decimal/
 is_root: false
-weight: 1090
+weight: 1060
 ---
 
 
@@ -38,6 +38,14 @@ def to_decimal(self, provider):
 | provider | `System.IFormatProvider` | Format data provider to use with data conversion operations. |
 
 **Returns:** float: The metadata signature value as a decimal.
+
+### Aliases
+
+These names call `to_decimal` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `to_decimal_iformat_provider` | `to_decimal_iformat_provider(provider)` |
 
 ### See Also
 * class [`ImageMetadataSignature`](/signature/python-net/groupdocs.signature.domain/imagemetadatasignature/)

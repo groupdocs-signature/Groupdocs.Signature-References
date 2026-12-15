@@ -5,7 +5,7 @@ description: "Word Document Template (.dot) are template files created by Micros
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/dot/
 is_root: false
-weight: 3500
+weight: 3510
 ---
 
 

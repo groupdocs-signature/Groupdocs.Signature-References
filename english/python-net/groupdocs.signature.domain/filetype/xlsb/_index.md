@@ -5,7 +5,7 @@ description: "Excel Binary Spreadsheet (.xlsb) specifies the Excel Binary File F
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/xlsb/
 is_root: false
-weight: 3420
+weight: 3430
 ---
 
 

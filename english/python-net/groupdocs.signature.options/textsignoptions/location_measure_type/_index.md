@@ -11,7 +11,7 @@ weight: 2100
 
 ## location_measure_type property
 
-The measure type (pixels, percents or millimeters) for `left` and `top` properties.
+The measure type (pixels, percents or millimeters) for left and top properties.
 
 ### Definition:
 ```python

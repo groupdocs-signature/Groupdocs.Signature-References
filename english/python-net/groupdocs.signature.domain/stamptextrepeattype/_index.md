@@ -5,7 +5,7 @@ description: "StampTextRepeatType enum — GroupDocs.Signature for Python via .N
 type: docs
 url: /python-net/groupdocs.signature.domain/stamptextrepeattype/
 is_root: false
-weight: 690
+weight: 700
 ---
 
 

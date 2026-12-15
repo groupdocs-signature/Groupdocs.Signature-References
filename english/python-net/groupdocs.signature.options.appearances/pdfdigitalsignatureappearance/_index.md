@@ -13,11 +13,6 @@ weight: 30
 
 Describes the appearance of digital signatures on PDF documents.
 
-Learn more
-
-- See more simple examples on creating digital electronic signatures with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/sign-document-with-digital-signature-advanced/
-- See more advanced examples of settings of various electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/sign-documents-with-extra-digital-signature-properties/
-
 The PdfDigitalSignatureAppearance type exposes the following members:
 
 ### Constructors

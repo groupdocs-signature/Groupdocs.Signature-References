@@ -5,7 +5,7 @@ description: "The transparency of the QR code signature."
 type: docs
 url: /python-net/groupdocs.signature.options/qrcodesignoptions/transparency/
 is_root: false
-weight: 2210
+weight: 2220
 ---
 
 

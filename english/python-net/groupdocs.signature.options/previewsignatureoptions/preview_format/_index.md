@@ -1,7 +1,7 @@
 ---
 title: preview_format property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The preview images format."
+description: "The preview images format (default is PNG)."
 type: docs
 url: /python-net/groupdocs.signature.options/previewsignatureoptions/preview_format/
 is_root: false
@@ -11,9 +11,7 @@ weight: 2010
 
 ## preview_format property
 
-The preview images format.
-
-The default value is PNG.
+The preview images format (default is PNG).
 
 ### Definition:
 ```python

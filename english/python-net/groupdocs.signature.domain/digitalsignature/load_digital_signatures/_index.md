@@ -5,7 +5,7 @@ description: "Load digital signatures from all system X509 certificate stores."
 type: docs
 url: /python-net/groupdocs.signature.domain/digitalsignature/load_digital_signatures/
 is_root: false
-weight: 1050
+weight: 1040
 ---
 
 
@@ -81,6 +81,16 @@ def load_digital_signatures(cls, store_name, store_location):
 | store_location | `System.Security.Cryptography.X509Certificates.StoreLocation` | Location of a digital certificate storage. |
 
 **Returns:** list[DigitalSignature]: List of digital signatures.
+
+### Aliases
+
+These names call `load_digital_signatures` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `load_digital_signatures_store_name` | `load_digital_signatures_store_name(store_name, store_location)`<br>`load_digital_signatures_store_name(store_name)` |
+| `load_digital_signatures_file` | `load_digital_signatures_file(store_name, store_location)`<br>`load_digital_signatures_file(store_name)` |
+| `load_digital_signatures_string` | `load_digital_signatures_string(store_name, store_location)`<br>`load_digital_signatures_string(store_name)` |
 
 ### See Also
 * class [`DigitalSignature`](/signature/python-net/groupdocs.signature.domain/digitalsignature/)

@@ -5,7 +5,7 @@ description: "Comma Separated Values File (.csv) represents plain text files tha
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/csv/
 is_root: false
-weight: 3430
+weight: 3440
 ---
 
 

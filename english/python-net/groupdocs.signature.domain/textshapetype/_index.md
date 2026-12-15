@@ -5,7 +5,7 @@ description: "TextShapeType enum — GroupDocs.Signature for Python via .NET API
 type: docs
 url: /python-net/groupdocs.signature.domain/textshapetype/
 is_root: false
-weight: 760
+weight: 770
 ---
 
 

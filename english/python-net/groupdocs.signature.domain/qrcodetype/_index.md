@@ -5,7 +5,7 @@ description: "Specify QRCode type properties."
 type: docs
 url: /python-net/groupdocs.signature.domain/qrcodetype/
 is_root: false
-weight: 560
+weight: 570
 ---
 
 
@@ -20,8 +20,6 @@ The QrCodeType type exposes the following members:
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain/qrcodetype/equals/#other) | Determines whether the specified QRCode is equal to the current object. |
 | [equals](/signature/python-net/groupdocs.signature.domain/qrcodetype/equals/#obj) | Determines whether the specified object is equal to the current object. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/qrcodetype/equals_object/) |  |
-| [equals_qr_code_type](/signature/python-net/groupdocs.signature.domain/qrcodetype/equals_qr_code_type/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/qrcodetype/get_hash_code/) | Returns a hash code for the QR code type. |
 
 ### Properties

@@ -5,7 +5,7 @@ description: "Searches for signatures in a document using a list of SearchOption
 type: docs
 url: /python-net/groupdocs.signature/signature/search/
 is_root: false
-weight: 1140
+weight: 1060
 ---
 
 
@@ -15,8 +15,7 @@ Searches for signatures in a document using a list of [`SearchOptions`](/signatu
 
 Learn more
 
-- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+electronic+signatures+in+document
-- More about electronic signatures search dependent on eSign type: https://docs.groupdocs.com/display/signaturenet/Searching
+- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-electronic-signatures-in-document/
 
 ```python
 def search(self, search_options_list):
@@ -27,39 +26,7 @@ def search(self, search_options_list):
 | :- | :- | :- |
 | search_options_list | `List[SearchOptions]` | The search options collection. |
 
-**Returns:** SearchResult: Instance containing the list of found signatures.
-
-### Example
-
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import TextSearchOptions
-
-with Signature("signed.pdf") as signature:
-    result = signature.search([TextSearchOptions()])
-    for found in result.signatures:
-        print(f"Text signature '{found.text}' on page {found.page_number}")
-```
-
-## search {#search_options_list-predicate}
-
-Searches for signatures in the document using the provided search options and filters the results based on the specified predicate.
-
-Learn more:
-- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+electronic+signatures+in+document
-- More about electronic signatures search dependent on eSign type: https://docs.groupdocs.com/display/signaturenet/Searching
-
-```python
-def search(self, search_options_list, predicate):
-    ...
-```
-
-| Parameter | Type | Description |
-| :- | :- | :- |
-| search_options_list | `List[SearchOptions]` | A list of `SearchOptions` instances defining the criteria for searching signatures. |
-| predicate | `Func[BaseSignature, bool]` | The filter predicate to apply on the list of found signatures. |
-
-**Returns:** SearchResult: A `SearchResult` containing the signatures that match the specified search options and satisfy the predicate.
+**Returns:** `SearchResult` containing the list of found signatures.
 
 ### Example
 
@@ -77,6 +44,25 @@ def search_document_for_signatures():
 if __name__ == "__main__":
     search_document_for_signatures()
 ```
+
+## search {#search_options_list-predicate}
+
+Searches for signatures in the document using the provided search options and filters the results based on the specified predicate.
+
+Learn more
+- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-electronic-signatures-in-document/
+
+```python
+def search(self, search_options_list, predicate):
+    ...
+```
+
+| Parameter | Type | Description |
+| :- | :- | :- |
+| search_options_list | `List[SearchOptions]` | A list of SearchOptions instances defining the criteria for searching signatures. |
+| predicate | `Func[BaseSignature, bool]` | The filter predicate to apply on the list of found signatures. |
+
+**Returns:** SearchResult: Contains the signatures that match the specified search options and satisfy the predicate.
 
 ## search {#search_options}
 
@@ -104,8 +90,9 @@ def search(self, signature_type):
 
 Searches for specified signature types in the document by `SignatureType` value.
 
-- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+electronic+signatures+in+document
-- More about electronic signatures search dependent on eSign type: https://docs.groupdocs.com/display/signaturenet/Searching
+Learn more
+
+- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-electronic-signatures-in-document/
 
 ```python
 def search(self, signature_types):
@@ -139,8 +126,9 @@ if __name__ == "__main__":
 
 Searches for signatures in the document using all available search options and filters the results based on the specified predicate.
 
-- More about search electronic signatures in a documents using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+electronic+signatures+in+document
-- More about electronic signatures search dependent on eSign type: https://docs.groupdocs.com/display/signaturenet/Searching
+Learn more
+
+- More about search electronic signatures in a documents using GroupDocs.Signature: [How to search for electronic signatures inside document using C#](https://docs.groupdocs.com/signature/python-net/search-for-electronic-signatures-in-document/)
 
 ```python
 def search(self, predicate):
@@ -149,7 +137,7 @@ def search(self, predicate):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| predicate | `Func[BaseSignature, bool]` | Callable[[BaseSignature], bool] – a function that receives a `BaseSignature` and returns `True` to keep the signature or `False` to discard it. |
+| predicate | `Func[BaseSignature, bool]` | The filter predicate to apply on the list of found signatures. |
 
 **Returns:** list[BaseSignature]: A list of `BaseSignature` instances that satisfy the provided predicate.
 
@@ -159,15 +147,29 @@ def search(self, predicate):
 from groupdocs.signature import Signature
 from groupdocs.signature.options import TextSearchOptions
 
-def is_text_signature(sig):
-    return hasattr(sig, "text") and sig.text.startswith("Invoice")
 
-with Signature("signed.pdf") as signature:
-    # Search for text signatures and filter them with a custom predicate
-    result = signature.search([TextSearchOptions()], predicate=is_text_signature)
-    for found in result.signatures:
-        print(f"Found text signature: {found.text} on page {found.page_number}")
+def search_document_for_signatures():
+    with Signature("signed.pdf") as signature:
+        # Look for text signatures on every page
+        result = signature.search([TextSearchOptions()])
+        for found in result.signatures:
+            print(f"Text signature '{found.text}' on page {found.page_number}")
+
+
+if __name__ == "__main__":
+    search_document_for_signatures()
 ```
+
+### Aliases
+
+These names call `search` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `search_list` | `search_list(search_options_list)`<br>`search_list(search_options_list, predicate)` |
+| `search_search_options` | `search_search_options(search_options)` |
+| `search_signature_type` | `search_signature_type(signature_type)`<br>`search_signature_type(signature_types)` |
+| `search_func` | `search_func(predicate)` |
 
 ### See Also
 * class [`Signature`](/signature/python-net/groupdocs.signature/signature/)

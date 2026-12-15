@@ -13,7 +13,7 @@ weight: 2060
 
 The issuer name of the certificate to validate.
 
-The value is case sensitive. If this property is set, verification will check if the signature's issuer name contains or equals the passed value.
+Value is case sensitive. If this property is set, verification will check if the signature's issuer name contains or equals the passed value.
 
 ### Definition:
 ```python

@@ -13,6 +13,8 @@ weight: 2050
 
 The distinguished subject name of the certificate to search for when a non‑empty value is provided.
 
+A partial name is sufficient, e.g., `CN=John Smith`; case is ignored.
+
 ### Definition:
 ```python
 @property

@@ -13,11 +13,6 @@ weight: 190
 
 Represents file type.
 
-Learn more
-
-- More about file types supported by GroupDocs.Signature: Document formats supported by GroupDocs.Signature (https://docs.groupdocs.com/display/signaturenet/Supported+Document+Formats)
-- More about how to get supported formats list in C#: How to get supported file formats in C# code (https://docs.groupdocs.com/display/signaturenet/Get+supported+file+formats)
-
 The FileType type exposes the following members:
 
 ### Methods
@@ -25,8 +20,6 @@ The FileType type exposes the following members:
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain/filetype/equals/#other) | Determines whether the current FileType is the same as the specified FileType object. |
 | [equals](/signature/python-net/groupdocs.signature.domain/filetype/equals/#obj) | Determines whether the current [`FileType`](/signature/python-net/groupdocs.signature.domain/filetype/) is the same as the specified object. |
-| [equals_file_type](/signature/python-net/groupdocs.signature.domain/filetype/equals_file_type/) |  |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/filetype/equals_object/) |  |
 | [from_extension](/signature/python-net/groupdocs.signature.domain/filetype/from_extension/#extension) | Maps file extension to file type. |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/filetype/get_hash_code/) | Returns the hash code for the current [`FileType`](/signature/python-net/groupdocs.signature.domain/filetype/) object. |
 | [get_supported_file_types](/signature/python-net/groupdocs.signature.domain/filetype/get_supported_file_types/) | Retrieves supported file types. |
@@ -82,6 +75,7 @@ The FileType type exposes the following members:
 | [XLSM](/signature/python-net/groupdocs.signature.domain/filetype/xlsm/) | Excel Open XML Macro-Enabled Spreadsheet (.xlsm) is a type of Spreadsheet files that support macros. Learn more about this file format here. |
 | [XLT](/signature/python-net/groupdocs.signature.domain/filetype/xlt/) | Excel binary Template (.xlt) represents Excel Template File Format. Learn more about this file format here. |
 | [XLTM](/signature/python-net/groupdocs.signature.domain/filetype/xltm/) | Excel Office OpenXML file Template (.xltm) represents Excel Template File Format. Learn more about this file format here. |
+| [XLTX](/signature/python-net/groupdocs.signature.domain/filetype/xltx/) | Excel Open XML Template (.xltx). |
 | [XLSB](/signature/python-net/groupdocs.signature.domain/filetype/xlsb/) | Excel Binary Spreadsheet (.xlsb) specifies the Excel Binary File Format, which is a collection of records and structures that specify Excel workbook content. Learn more about this file format here. |
 | [CSV](/signature/python-net/groupdocs.signature.domain/filetype/csv/) | Comma Separated Values File (.csv) represents plain text files that contain records of data with comma separated values. Learn more about this file format here. |
 | [TSV](/signature/python-net/groupdocs.signature.domain/filetype/tsv/) | Tab Separated Values File (.tsv) represents data separated with tabs in plain text format. Learn more about this file format here. |

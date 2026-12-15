@@ -24,7 +24,6 @@ The Event type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/event/equals/#obj) | Compares this Event with another Event for equality. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/event/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/event/get_hash_code/) | Returns the hash code for the Event. |
 
 ### Properties

@@ -66,7 +66,7 @@ def release_signature_stream(preview_options, signature_stream):
 
 def generate_signature_preview_to_file():
     # Describe the signature exactly as you would for signing
-    sign_options = TextSignOptions("John Smith")
+    sign_options = TextSignOptions("Grace Holloway")
     sign_options.width = 200
     sign_options.height = 50
     sign_options.fore_color = Color.dark_blue
@@ -89,7 +89,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "text_signature.png" >}}  
 ```text
-Binary file (PNG, 983 bytes)
+Binary file (PNG, 1 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-signatures-preview/generate_signature_preview_to_file/text_signature.png)
 {{< /tab >}}
@@ -160,7 +160,7 @@ def release_signature_stream(preview_options, signature_stream):
 
 def generate_signature_previews_in_different_formats():
     signatures = [
-        ("barcode", BarcodeSignOptions("123456789012", BarcodeTypes.CODE128), FORMATS.JPEG),
+        ("barcode", BarcodeSignOptions("HL2027014", BarcodeTypes.CODE128), FORMATS.JPEG),
         ("qr_code", QrCodeSignOptions("https://www.groupdocs.com/", QrCodeTypes.QR), FORMATS.GIF),
         ("barcode_vector", BarcodeSignOptions("GROUPDOCS", BarcodeTypes.CODE39), FORMATS.SVG),
     ]
@@ -176,7 +176,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "generate-signature-previews-in-different-formats-outputs.zip" >}}  
 ```text
-barcode.jpeg (8 KB)
+barcode.jpeg (9 KB)
 barcode_vector.svg (3 KB)
 qr_code.gif (4 KB)
 ```
@@ -190,7 +190,7 @@ qr_code.gif (4 KB)
 
 You may easily run the code above and see the feature in action in our GitHub examples:
 
-* [GroupDocs.Signature for Python examples, plugins, and showcase](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python)
+* [GroupDocs.Signature for Python examples, plugins, and showcase](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET)
 
 ### Free Online Apps
 

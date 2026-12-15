@@ -15,8 +15,7 @@ Represents the FormField signature options for PDF documents.
 
 Provides options for creating or updating form field signatures in PDF files.
 
-- Basic usage of creating FormField electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/eSign+document+with+Form+Field+signature
-- Advanced usage of settings of FormField electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Sign+document+with+Form+Field+signature+-+advanced
+- Basic usage of creating FormField electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/esign-document-with-form-field-signature/
 
 The FormFieldSignOptions type exposes the following members:
 
@@ -33,7 +32,7 @@ The FormFieldSignOptions type exposes the following members:
 | [horizontal_alignment](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/horizontal_alignment/) | The horizontal alignment of the image on a document page. |
 | [left](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/left/) | The left X position of the signature area on the document page in measure units (pixels, percents, or millimeters). |
 | [location_measure_type](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/location_measure_type/) | The measure type (pixels, percents or millimeters) for Left and Top properties. |
-| [margin](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/margin/) | The default space between the image and document edges (applies when horizontal or vertical alignment is set). |
+| [margin](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/margin/) | The space that is specified by default between Image and Document edges (works if horizontal or vertical alignment is specified). |
 | [margin_measure_type](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/margin_measure_type/) | The margin measurement type (pixels, percents, or millimeters). |
 | [rotation_angle](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/rotation_angle/) | The rotation angle, measured clockwise. |
 | [signature](/signature/python-net/groupdocs.signature.options/formfieldsignoptions/signature/) | The FormField of the signature. |
@@ -57,13 +56,13 @@ The FormFieldSignOptions type exposes the following members:
 | [native](/signature/python-net/groupdocs.signature.options/textsignoptions/native/) | The native attribute. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [page_number](/signature/python-net/groupdocs.signature.options/signoptions/page_number/) | The document page number for signing. (inherited from [`SignOptions`](/signature/python-net/groupdocs.signature.options/signoptions/)) |
 | [pages_setup](/signature/python-net/groupdocs.signature.options/signoptions/pages_setup/) | The options to specify pages to be signed. (inherited from [`SignOptions`](/signature/python-net/groupdocs.signature.options/signoptions/)) |
-| [shape_position](/signature/python-net/groupdocs.signature.options/textsignoptions/shape_position/) | The shape position defines where the shape should be presented in the document layout. Available only for Word documents. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
-| [shape_type](/signature/python-net/groupdocs.signature.options/textsignoptions/shape_type/) | The type of shape to put text. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
+| [shape_position](/signature/python-net/groupdocs.signature.options/textsignoptions/shape_position/) | The position where the shape is presented in the document layout. Available only for Word documents. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
+| [shape_type](/signature/python-net/groupdocs.signature.options/textsignoptions/shape_type/) | The type of shape used to render the text. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [signature_id](/signature/python-net/groupdocs.signature.options/textsignoptions/signature_id/) | The unique ID of the signature, usable in verification options and supported only for PDF documents. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [signature_implementation](/signature/python-net/groupdocs.signature.options/textsignoptions/signature_implementation/) | The type of text signature implementation. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [signature_type](/signature/python-net/groupdocs.signature.options/signoptions/signature_type/) | The signature type (`SignatureType`). (inherited from [`SignOptions`](/signature/python-net/groupdocs.signature.options/signoptions/)) |
 | [text](/signature/python-net/groupdocs.signature.options/textsignoptions/text/) | The text of the signature. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
-| [text_horizontal_alignment](/signature/python-net/groupdocs.signature.options/textsignoptions/text_horizontal_alignment/) | The horizontal alignment of text inside a signature, supported only for Image and Annotation signature implementations (see `TextSignatureImplementation` SignatureImplementation property). (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
+| [text_horizontal_alignment](/signature/python-net/groupdocs.signature.options/textsignoptions/text_horizontal_alignment/) | The horizontal alignment of text inside a signature. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [text_vertical_alignment](/signature/python-net/groupdocs.signature.options/textsignoptions/text_vertical_alignment/) | The vertical alignment of text inside a signature. (inherited from [`TextSignOptions`](/signature/python-net/groupdocs.signature.options/textsignoptions/)) |
 | [zorder](/signature/python-net/groupdocs.signature.options/signoptions/zorder/) | The Z-order position of the text signature, which determines the display order of overlapping signatures. (inherited from [`SignOptions`](/signature/python-net/groupdocs.signature.options/signoptions/)) |
 

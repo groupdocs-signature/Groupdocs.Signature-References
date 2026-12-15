@@ -35,5 +35,13 @@ def clone(self, value):
 
 **Returns:** PresentationMetadataSignature: Cloned metadata signature instance.
 
+### Aliases
+
+These names call `clone` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `clone_object` | `clone_object(value)` |
+
 ### See Also
 * class [`PresentationMetadataSignature`](/signature/python-net/groupdocs.signature.domain/presentationmetadatasignature/)

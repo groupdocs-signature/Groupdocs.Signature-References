@@ -13,7 +13,9 @@ weight: 2020
 
 The PDF document permissions such as printing, modification and data extraction.
 
-To modify these permissions, the PermissionsPassword must be set. For a code sample, see the documentation.
+To be able to change these permissions later, set the PermissionsPassword; without it a random one is used.
+
+For a code sample, see the documentation.
 
 ### Definition:
 ```python

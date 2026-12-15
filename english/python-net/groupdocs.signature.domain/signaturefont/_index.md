@@ -5,7 +5,7 @@ description: "The SignatureFont class specifies font properties for a text signa
 type: docs
 url: /python-net/groupdocs.signature.domain/signaturefont/
 is_root: false
-weight: 620
+weight: 630
 ---
 
 

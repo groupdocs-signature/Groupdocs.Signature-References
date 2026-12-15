@@ -18,7 +18,7 @@ def clone(self):
     ...
 ```
 
-**Returns:** Border: Newly created Border instance with same properties.
+**Returns:** Newly created Border instance with same properties.
 
 ### See Also
 * class [`Border`](/signature/python-net/groupdocs.signature.domain/border/)

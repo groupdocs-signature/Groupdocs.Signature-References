@@ -1,7 +1,7 @@
 ---
 title: xad_es_type property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The XAdES type (DigitalSignature.xadestype)."
+description: "The XAdES type (DigitalSignature.x_ad_es_type)."
 type: docs
 url: /python-net/groupdocs.signature.domain/digitalsignature/xad_es_type/
 is_root: false

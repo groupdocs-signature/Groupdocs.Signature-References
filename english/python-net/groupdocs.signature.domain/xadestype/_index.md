@@ -5,7 +5,7 @@ description: "XAdESType enum — GroupDocs.Signature for Python via .NET API ref
 type: docs
 url: /python-net/groupdocs.signature.domain/xadestype/
 is_root: false
-weight: 870
+weight: 880
 ---
 
 

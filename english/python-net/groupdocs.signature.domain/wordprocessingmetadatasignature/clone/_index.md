@@ -35,5 +35,13 @@ def clone(self, value):
 
 **Returns:** WordProcessingMetadataSignature: A cloned metadata signature instance.
 
+### Aliases
+
+These names call `clone` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `clone_object` | `clone_object(value)` |
+
 ### See Also
 * class [`WordProcessingMetadataSignature`](/signature/python-net/groupdocs.signature.domain/wordprocessingmetadatasignature/)

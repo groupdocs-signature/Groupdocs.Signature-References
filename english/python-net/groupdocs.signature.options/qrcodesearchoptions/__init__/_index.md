@@ -57,17 +57,5 @@ def __init__(self, encode_type, text):
 | encode_type | `QrCodeType` | Specifies QR-Code encode type. |
 | text | `str` | Set text of QR-Code signature. |
 
-### Example
-
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import QrCodeSearchOptions
-
-with Signature("signed.pdf") as signature:
-    options = QrCodeSearchOptions()
-    result = signature.search([options])
-    print(f"Found {len(result.signatures)} QR code signature(s)")
-```
-
 ### See Also
 * class [`QrCodeSearchOptions`](/signature/python-net/groupdocs.signature.options/qrcodesearchoptions/)

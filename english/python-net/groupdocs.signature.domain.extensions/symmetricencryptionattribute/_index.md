@@ -25,11 +25,7 @@ The SymmetricEncryptionAttribute type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [decode](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/decode/#source) | Decrypts the passed string based on algorithm type, key, and salt parameters. |
-| [decode_file](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/decode_file/) |  |
-| [decode_string](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/decode_string/) |  |
 | [encode](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/encode/#source) | Encrypts string based on provided algorithm type, key and salt parameters. |
-| [encode_file](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/encode_file/) |  |
-| [encode_string](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/encode_string/) |  |
 
 ### See Also
 * module [`groupdocs.signature.domain.extensions`](/signature/python-net/groupdocs.signature.domain.extensions/)

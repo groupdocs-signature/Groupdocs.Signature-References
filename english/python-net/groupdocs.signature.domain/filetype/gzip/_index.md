@@ -5,7 +5,7 @@ description: "GZip compressed archive (.gz) compressing files with a high compre
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/gzip/
 is_root: false
-weight: 3640
+weight: 3650
 ---
 
 

@@ -5,7 +5,7 @@ description: "WordPerfect Document (.wpd)"
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/azw3/
 is_root: false
-weight: 3590
+weight: 3600
 ---
 
 

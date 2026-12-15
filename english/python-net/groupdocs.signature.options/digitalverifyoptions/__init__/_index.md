@@ -25,10 +25,8 @@ from groupdocs.signature import Signature
 from groupdocs.signature.options import DigitalVerifyOptions
 
 with Signature("signed.pdf") as signature:
-    options = DigitalVerifyOptions("certificate.pfx")
-    options.password = "1234567890"
-    result = signature.verify(options)
-    print(f"Verification result: {result.is_valid}")
+    result = signature.verify(DigitalVerifyOptions())
+    print(f"Digital signatures valid: {result.is_valid}")
 ```
 
 ## __init__ {#certificate_file_path}
@@ -50,8 +48,11 @@ def __init__(self, certificate_file_path):
 from groupdocs.signature import Signature
 from groupdocs.signature.options import DigitalVerifyOptions
 
-options = DigitalVerifyOptions("certificate.pfx")
-options.password = "1234567890"
+with Signature("signed.pdf") as signature:
+    options = DigitalVerifyOptions("certificate.pfx")
+    options.password = "1234567890"
+    result = signature.verify(options)
+    print(f"Signed with this certificate: {result.is_valid}")
 ```
 
 ## __init__ {#certificate_stream}

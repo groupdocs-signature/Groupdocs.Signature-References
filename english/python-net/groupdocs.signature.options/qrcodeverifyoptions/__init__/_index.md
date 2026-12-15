@@ -44,16 +44,6 @@ def __init__(self, text):
 | :- | :- | :- |
 | text | `str` | QR-code text to verify. |
 
-### Example
-
-```python
-from groupdocs.signature.options import QrCodeVerifyOptions
-
-# Create options and set the QR-code text to verify
-options = QrCodeVerifyOptions()
-options.text = "Approved by John Smith"
-```
-
 ## __init__ {#text-encode_type}
 
 Initializes verification options for QR-Code signatures with text and QR-Code encode type to verify.

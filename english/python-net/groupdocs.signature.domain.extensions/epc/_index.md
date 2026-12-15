@@ -24,7 +24,6 @@ The EPC type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/epc/equals/#obj) | Overrides the Equals method to compare EPC properties. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/epc/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/epc/get_hash_code/) | Computes the hash code for the EPC. |
 
 ### Properties
@@ -36,11 +35,11 @@ The EPC type exposes the following members:
 | [code](/signature/python-net/groupdocs.signature.domain.extensions/epc/code/) | The business code, up to 4 characters. |
 | [iban](/signature/python-net/groupdocs.signature.domain.extensions/epc/iban/) | The beneficiary's account (IBAN). |
 | [identification](/signature/python-net/groupdocs.signature.domain.extensions/epc/identification/) | The EPC / SEPA QR-Code identification. By default this value is set to SCT. |
-| [information](/signature/python-net/groupdocs.signature.domain.extensions/epc/information/) | The hint information, with a maximum length of 70 characters. |
+| [information](/signature/python-net/groupdocs.signature.domain.extensions/epc/information/) | The hint information. Maximum 70 characters. |
 | [name](/signature/python-net/groupdocs.signature.domain.extensions/epc/name/) | The Beneficiary's Name with a maximum length of 70 characters. |
-| [reference](/signature/python-net/groupdocs.signature.domain.extensions/epc/reference/) | The payment reference (maximum 35 characters). |
+| [reference](/signature/python-net/groupdocs.signature.domain.extensions/epc/reference/) | The payment reference (maximum 35 characters); this field and the Remittance Information field are mutually exclusive. |
 | [remittance](/signature/python-net/groupdocs.signature.domain.extensions/epc/remittance/) | The remittance information (maximum 140 characters). |
-| [version](/signature/python-net/groupdocs.signature.domain.extensions/epc/version/) | The EPC / SEPA QR-Code version implementation, defaulting to "002". |
+| [version](/signature/python-net/groupdocs.signature.domain.extensions/epc/version/) | The EPC / SEPA QR-Code version implementation. By default this value is set to 002. |
 
 ### See Also
 * module [`groupdocs.signature.domain.extensions`](/signature/python-net/groupdocs.signature.domain.extensions/)

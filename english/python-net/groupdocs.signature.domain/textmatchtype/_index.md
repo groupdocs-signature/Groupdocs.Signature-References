@@ -5,7 +5,7 @@ description: "TextMatchType enum — GroupDocs.Signature for Python via .NET API
 type: docs
 url: /python-net/groupdocs.signature.domain/textmatchtype/
 is_root: false
-weight: 750
+weight: 760
 ---
 
 

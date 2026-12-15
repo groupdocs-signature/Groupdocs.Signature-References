@@ -18,15 +18,6 @@ def __init__(self):
     ...
 ```
 
-### Example
-
-```python
-from groupdocs.signature.options import ImageSignOptions
-
-# Create image signature options using an image file path
-options = ImageSignOptions("signature.jpg")
-```
-
 ## __init__ {#image_file_path}
 
 Initializes ImageSignOptions with an image file.

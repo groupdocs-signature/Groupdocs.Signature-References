@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** Result of comparison.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_stamp_type` | `equals_stamp_type(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`StampType`](/signature/python-net/groupdocs.signature.domain/stamptype/)

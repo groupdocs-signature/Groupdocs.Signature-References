@@ -5,7 +5,7 @@ description: "Converts the metadata signature value to a float."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignature/to_single/
 is_root: false
-weight: 1160
+weight: 1100
 ---
 
 
@@ -36,6 +36,14 @@ def to_single(self, provider):
 | provider | `System.IFormatProvider` | Format data provider to use with data conversion operations. |
 
 **Returns:** float: The Metadata Signature value as float.
+
+### Aliases
+
+These names call `to_single` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `to_single_iformat_provider` | `to_single_iformat_provider(provider)` |
 
 ### See Also
 * class [`MetadataSignature`](/signature/python-net/groupdocs.signature.domain/metadatasignature/)

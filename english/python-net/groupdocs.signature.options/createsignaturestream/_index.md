@@ -24,11 +24,8 @@ The CreateSignatureStream type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [begin_invoke](/signature/python-net/groupdocs.signature.options/createsignaturestream/begin_invoke/#preview_options-callback-object) |  |
-| [begin_invoke_preview_signature_options](/signature/python-net/groupdocs.signature.options/createsignaturestream/begin_invoke_preview_signature_options/) |  |
 | [end_invoke](/signature/python-net/groupdocs.signature.options/createsignaturestream/end_invoke/#result) |  |
-| [end_invoke_iasync_result](/signature/python-net/groupdocs.signature.options/createsignaturestream/end_invoke_iasync_result/) |  |
 | [invoke](/signature/python-net/groupdocs.signature.options/createsignaturestream/invoke/#preview_options) |  |
-| [invoke_preview_signature_options](/signature/python-net/groupdocs.signature.options/createsignaturestream/invoke_preview_signature_options/) |  |
 
 ### See Also
 * module [`groupdocs.signature.options`](/signature/python-net/groupdocs.signature.options/)

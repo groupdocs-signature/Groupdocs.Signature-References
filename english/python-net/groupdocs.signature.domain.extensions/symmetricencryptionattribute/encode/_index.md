@@ -5,7 +5,7 @@ description: "Encrypts string based on provided algorithm type, key and salt par
 type: docs
 url: /python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/encode/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 
@@ -23,6 +23,15 @@ def encode(self, source):
 | source | `str` | Source string to encode. |
 
 **Returns:** str: Encoded string.
+
+### Aliases
+
+These names call `encode` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `encode_file` | `encode_file(source)` |
+| `encode_string` | `encode_string(source)` |
 
 ### See Also
 * class [`SymmetricEncryptionAttribute`](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryptionattribute/)

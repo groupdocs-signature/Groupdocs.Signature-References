@@ -65,7 +65,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "signed_image.pdf" >}}  
 ```text
-Binary file (PDF, 40 KB)
+Binary file (PDF, 105 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/electronic-signature-types/esign-document-with-image-signature/sign_with_image_signature/signed_image.pdf)
 {{< /tab >}}
@@ -126,7 +126,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "signed_image_advanced.pdf" >}}  
 ```text
-Binary file (PDF, 55 KB)
+Binary file (PDF, 134 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/electronic-signature-types/esign-document-with-image-signature/sign_with_image_signature_advanced/signed_image_advanced.pdf)
 {{< /tab >}}
@@ -171,7 +171,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "signed_image_stream.pdf" >}}  
 ```text
-Binary file (PDF, 40 KB)
+Binary file (PDF, 105 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/electronic-signature-types/esign-document-with-image-signature/sign_with_image_from_stream/signed_image_stream.pdf)
 {{< /tab >}}

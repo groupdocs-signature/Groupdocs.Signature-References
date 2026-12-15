@@ -25,11 +25,7 @@ The SymmetricEncryption type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [decode](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/decode/#source) | Decrypts a string using the configured algorithm, key, and salt. |
-| [decode_file](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/decode_file/) |  |
-| [decode_string](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/decode_string/) |  |
-| [encode](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/encode/#source) | Encrypts string based on provided algorithm type, key and salt parameters. |
-| [encode_file](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/encode_file/) |  |
-| [encode_string](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/encode_string/) |  |
+| [encode](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/encode/#source) | Encrypts a string using the specified algorithm, key, and salt. |
 
 ### Properties
 | Property | Description |

@@ -5,7 +5,7 @@ description: "OpenDocument Spreadsheet (.ods) stands for OpenDocument Spreadshee
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/ods/
 is_root: false
-weight: 3450
+weight: 3460
 ---
 
 

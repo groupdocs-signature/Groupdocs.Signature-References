@@ -5,7 +5,7 @@ description: "ShapePosition enum — GroupDocs.Signature for Python via .NET API
 type: docs
 url: /python-net/groupdocs.signature.domain/shapeposition/
 is_root: false
-weight: 600
+weight: 610
 ---
 
 

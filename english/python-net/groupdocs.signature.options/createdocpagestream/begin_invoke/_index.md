@@ -22,5 +22,13 @@ def begin_invoke(self, page_data, callback, object):
 | callback | `System.AsyncCallback` |  |
 | object | `Any` |  |
 
+### Aliases
+
+These names call `begin_invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `begin_invoke_preview_page_data` | `begin_invoke_preview_page_data(page_data, callback, object)` |
+
 ### See Also
 * class [`CreateDocPageStream`](/signature/python-net/groupdocs.signature.options/createdocpagestream/)

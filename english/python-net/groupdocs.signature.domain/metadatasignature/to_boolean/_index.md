@@ -5,7 +5,7 @@ description: "Converts to boolean."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignature/to_boolean/
 is_root: false
-weight: 1080
+weight: 1050
 ---
 
 

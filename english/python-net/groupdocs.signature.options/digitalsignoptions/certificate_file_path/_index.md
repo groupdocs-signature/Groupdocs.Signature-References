@@ -11,9 +11,7 @@ weight: 2030
 
 ## certificate_file_path property
 
-The digital certificate file path.
-
-This property is used only if `CertificateStream` is not specified.
+The digital certificate file path. Used only if `certificate_stream` is not specified.
 
 ### Definition:
 ```python

@@ -13,6 +13,8 @@ weight: 2030
 
 The preview images page numbers.
 
+Page numbers start at 1 (the first page is 1), like the other page numbers of the API. When it is not set, every page is previewed. A page number below 1 raises a `ValueError`.
+
 ### Definition:
 ```python
 @property

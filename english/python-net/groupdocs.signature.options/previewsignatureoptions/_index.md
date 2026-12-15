@@ -24,7 +24,7 @@ The PreviewSignatureOptions type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
-| [preview_format](/signature/python-net/groupdocs.signature.options/previewsignatureoptions/preview_format/) | The preview images format. |
+| [preview_format](/signature/python-net/groupdocs.signature.options/previewsignatureoptions/preview_format/) | The preview images format (default is PNG). |
 | [sign_options](/signature/python-net/groupdocs.signature.options/previewsignatureoptions/sign_options/) | The signature options for generating a preview. |
 | [signature_id](/signature/python-net/groupdocs.signature.options/previewsignatureoptions/signature_id/) | The unique value that distinguishes the signature. |
 

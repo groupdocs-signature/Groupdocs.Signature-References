@@ -5,7 +5,7 @@ description: "Determines whether the specified signature object is equal to this
 type: docs
 url: /python-net/groupdocs.signature.domain/imagemetadatasignature/equals/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
@@ -23,6 +23,14 @@ def equals(self, obj):
 | obj | `Any` | Signature object to compare with. |
 
 **Returns:** bool: True if the passed signature object has the same type and all its properties are equal to this instance's properties.
+
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_object` | `equals_object(obj)` |
 
 ### See Also
 * class [`ImageMetadataSignature`](/signature/python-net/groupdocs.signature.domain/imagemetadatasignature/)

@@ -5,7 +5,7 @@ description: "Converts the metadata signature to a string."
 type: docs
 url: /python-net/groupdocs.signature.domain/wordprocessingmetadatasignature/to_string/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
@@ -39,6 +39,15 @@ def to_string(self, format, provider):
 | provider | `System.IFormatProvider` | Format data provider to use with data conversion operations. |
 
 **Returns:** str: The metadata signature value as a string.
+
+### Aliases
+
+These names call `to_string` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `to_string_file` | `to_string_file(format, provider)` |
+| `to_string_string` | `to_string_string(format, provider)` |
 
 ### See Also
 * class [`WordProcessingMetadataSignature`](/signature/python-net/groupdocs.signature.domain/wordprocessingmetadatasignature/)

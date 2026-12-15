@@ -25,10 +25,6 @@ The HIBCPASData type exposes the following members:
 | :- | :- |
 | [add_record](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record/#data_type-data) | Adds a new [`HIBCPASRecord`](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasrecord/) with the given data type and data. |
 | [add_record](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record/#record) | Adds a new record. |
-| [add_record_file](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record_file/) |  |
-| [add_record_hibcpas_data_type](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record_hibcpas_data_type/) |  |
-| [add_record_hibcpas_record](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record_hibcpas_record/) |  |
-| [add_record_string](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/add_record_string/) |  |
 | [clear](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/clear/) | Clears records list. |
 
 ### Properties

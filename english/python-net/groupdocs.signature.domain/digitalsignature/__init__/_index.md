@@ -1,7 +1,7 @@
 ---
 title: __init__ constructor
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Initializes a digital signature with default parameters."
+description: "Initializes Digital signature with default parameters."
 type: docs
 url: /python-net/groupdocs.signature.domain/digitalsignature/__init__/
 is_root: false
@@ -11,7 +11,7 @@ weight: 10
 
 ## __init__
 
-Initializes a digital signature with default parameters.
+Initializes Digital signature with default parameters.
 
 ```python
 def __init__(self):
@@ -20,7 +20,7 @@ def __init__(self):
 
 ## __init__ {#signature_id}
 
-Initializes a digital signature with a known signature identifier.
+Initializes a digital signature with a known SignatureId.
 
 ```python
 def __init__(self, signature_id):
@@ -56,11 +56,11 @@ def __init__(self, store, index):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | store | `System.Security.Cryptography.X509Certificates.X509Store` | X509 store. |
-| index | `int` | Index of the certificate. |
+| index | `int` | Index of certificate. |
 
 ## __init__ {#certificate}
 
-Initializes a digital signature with the specified certificate.
+Initializes a DigitalSignature with the specified X509 certificate.
 
 ```python
 def __init__(self, certificate):

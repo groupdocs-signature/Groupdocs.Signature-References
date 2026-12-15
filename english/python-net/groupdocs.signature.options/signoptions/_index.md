@@ -15,8 +15,7 @@ Represents the signature options.
 
 Learn more
 
-- See more simple examples on creating various electronic signatures with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/electronic-signature-types/
-- See more advanced examples of settings of various electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/signing/
+- See more simple examples on creating various electronic signatures with GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/electronic-signature-types/
 
 The SignOptions type exposes the following members:
 

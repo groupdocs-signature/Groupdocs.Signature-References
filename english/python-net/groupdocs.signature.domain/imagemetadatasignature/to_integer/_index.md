@@ -5,7 +5,7 @@ description: "Converts the metadata signature value to an integer."
 type: docs
 url: /python-net/groupdocs.signature.domain/imagemetadatasignature/to_integer/
 is_root: false
-weight: 1130
+weight: 1080
 ---
 
 

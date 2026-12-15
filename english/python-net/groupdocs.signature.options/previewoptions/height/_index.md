@@ -13,6 +13,8 @@ weight: 2010
 
 The preview images height.
 
+The height of each preview image in pixels; see [`PreviewOptions.width`](/signature/python-net/groupdocs.signature.options/previewoptions/width/).
+
 ### Definition:
 ```python
 @property

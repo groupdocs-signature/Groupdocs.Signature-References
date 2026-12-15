@@ -32,8 +32,8 @@ The DocumentInfo type exposes the following members:
 | [image_signatures](/signature/python-net/groupdocs.signature.domain/documentinfo/image_signatures/) | The collection of document image signatures added or updated by [`Signature`](/signature/python-net/groupdocs.signature/signature/) methods. |
 | [max_page_height](/signature/python-net/groupdocs.signature.domain/documentinfo/max_page_height/) | The maximum page height. |
 | [metadata_signatures](/signature/python-net/groupdocs.signature.domain/documentinfo/metadata_signatures/) | The collection of document metadata signatures. |
-| [page_count](/signature/python-net/groupdocs.signature.domain/documentinfo/page_count/) | The document pages count. |
-| [pages](/signature/python-net/groupdocs.signature.domain/documentinfo/pages/) | The collection of document page descriptions. |
+| [page_count](/signature/python-net/groupdocs.signature.domain/documentinfo/page_count/) | The number of pages in the document. |
+| [pages](/signature/python-net/groupdocs.signature.domain/documentinfo/pages/) | The collection of document pages descriptions. |
 | [process_logs](/signature/python-net/groupdocs.signature.domain/documentinfo/process_logs/) | The collection of document history processes like Sign, Update, Delete. |
 | [qr_code_signatures](/signature/python-net/groupdocs.signature.domain/documentinfo/qr_code_signatures/) | The collection of document QR-code signatures added or updated by [`Signature`](/signature/python-net/groupdocs.signature/signature/) methods. |
 | [signatures](/signature/python-net/groupdocs.signature.domain/documentinfo/signatures/) | The collection of all signature types in the document as [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/) objects. |

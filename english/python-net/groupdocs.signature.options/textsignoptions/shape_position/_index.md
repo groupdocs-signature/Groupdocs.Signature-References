@@ -1,7 +1,7 @@
 ---
 title: shape_position property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The shape position defines where the shape should be presented in the document layout."
+description: "The position where the shape is presented in the document layout."
 type: docs
 url: /python-net/groupdocs.signature.options/textsignoptions/shape_position/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2150
 
 ## shape_position property
 
-The shape position defines where the shape should be presented in the document layout. Available only for Word documents.
+The position where the shape is presented in the document layout. Available only for Word documents.
 
 ### Definition:
 ```python

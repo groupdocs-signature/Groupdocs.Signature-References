@@ -5,16 +5,13 @@ description: "Generates a signature preview based on the given SignOptions."
 type: docs
 url: /python-net/groupdocs.signature/signature/generate_signature_preview/
 is_root: false
-weight: 1120
+weight: 1040
 ---
 
 
 ## generate_signature_preview {#preview_options}
 
 Generates a signature preview based on the given SignOptions.
-
-Learn more about how to generate previews of the signatures:
-- https://docs.groupdocs.com/display/signaturenet/Generate+signatures+preview
 
 ```python
 def generate_signature_preview(cls, preview_options):

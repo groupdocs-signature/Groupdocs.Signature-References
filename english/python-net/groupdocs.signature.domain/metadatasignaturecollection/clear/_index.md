@@ -5,7 +5,7 @@ description: "Removes all items from the collection."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignaturecollection/clear/
 is_root: false
-weight: 1060
+weight: 1040
 ---
 
 

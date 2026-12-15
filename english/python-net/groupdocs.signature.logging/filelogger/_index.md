@@ -23,15 +23,9 @@ The FileLogger type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [error](/signature/python-net/groupdocs.signature.logging/filelogger/error/#message-ex) | Writes an error message to the console. |
-| [error_file](/signature/python-net/groupdocs.signature.logging/filelogger/error_file/) |  |
-| [error_string](/signature/python-net/groupdocs.signature.logging/filelogger/error_string/) |  |
-| [trace](/signature/python-net/groupdocs.signature.logging/filelogger/trace/#message) | Writes trace message to the console. |
-| [trace_file](/signature/python-net/groupdocs.signature.logging/filelogger/trace_file/) |  |
-| [trace_string](/signature/python-net/groupdocs.signature.logging/filelogger/trace_string/) |  |
+| [error](/signature/python-net/groupdocs.signature.logging/filelogger/error/#message-ex) | Writes an error message to the console, providing information about unrecoverable events in the application flow. |
+| [trace](/signature/python-net/groupdocs.signature.logging/filelogger/trace/#message) | Writes a trace message to the console. |
 | [warning](/signature/python-net/groupdocs.signature.logging/filelogger/warning/#message) | Writes warning message to the console. |
-| [warning_file](/signature/python-net/groupdocs.signature.logging/filelogger/warning_file/) |  |
-| [warning_string](/signature/python-net/groupdocs.signature.logging/filelogger/warning_string/) |  |
 
 ### See Also
 * module [`groupdocs.signature.logging`](/signature/python-net/groupdocs.signature.logging/)

@@ -25,16 +25,15 @@ The ComboboxFormFieldSignature type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/clone/) | Clones the FormField signature instance. |
+| [clone](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/clone/) | Clones the form field signature instance. |
 | [equals](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/equals/#obj) | Compares this signature with another to determine equality. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/get_hash_code/) | Overrides GetHashCode method. |
 
 ### Properties
 | Property | Description |
 | :- | :- |
 | [items](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/items/) | The combo-box options list. |
-| [selected](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/selected/) | The selected value. |
+| [selected](/signature/python-net/groupdocs.signature.domain/comboboxformfieldsignature/selected/) | The selected value of the combobox form field. |
 | [created_on](/signature/python-net/groupdocs.signature.domain/basesignature/created_on/) | The signature creation date. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [deleted](/signature/python-net/groupdocs.signature.domain/basesignature/deleted/) | The flag indicating whether this signature was deleted from the document. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [height](/signature/python-net/groupdocs.signature.domain/basesignature/height/) | The height of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
@@ -42,7 +41,7 @@ The ComboboxFormFieldSignature type exposes the following members:
 | [left](/signature/python-net/groupdocs.signature.domain/basesignature/left/) | The left position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [modified_on](/signature/python-net/groupdocs.signature.domain/basesignature/modified_on/) | The signature modification date. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [name](/signature/python-net/groupdocs.signature.domain/formfieldsignature/name/) | The unique form field name. (inherited from [`FormFieldSignature`](/signature/python-net/groupdocs.signature.domain/formfieldsignature/)) |
-| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page number where the signature was found. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
+| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page the signature was found on. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_id](/signature/python-net/groupdocs.signature.domain/basesignature/signature_id/) | The unique identifier of the signature, used to modify the signature in the document via update or delete operations. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_type](/signature/python-net/groupdocs.signature.domain/basesignature/signature_type/) | The type of signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [top](/signature/python-net/groupdocs.signature.domain/basesignature/top/) | The top position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |

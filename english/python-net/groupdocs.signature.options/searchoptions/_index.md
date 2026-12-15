@@ -15,8 +15,7 @@ Represents the options for extracting signatures from a document.
 
 Learn more
 
-- See more simple examples on searching for various electronic signatures with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/search-for-electronic-signatures-in-document/
-- See more advanced examples of searching for various electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/signature/net/searching/
+- See more simple examples on searching for various electronic signatures with GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-electronic-signatures-in-document/
 
 The SearchOptions type exposes the following members:
 

@@ -25,15 +25,14 @@ The Corners type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain/corners/clone/) | Returns a copy of the object. |
+| [clone](/signature/python-net/groupdocs.signature.domain/corners/clone/) | Gets a copy of this object. |
 | [equals](/signature/python-net/groupdocs.signature.domain/corners/equals/#obj) | Determines whether the given object is equal to the current instance. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/corners/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/corners/get_hash_code/) | Overrides obtaining a unique hash code value. |
 
 ### Properties
 | Property | Description |
 | :- | :- |
-| [all](/signature/python-net/groupdocs.signature.domain/corners/all/) | The value for all corners. Changing any individual corner (e.g., top right) sets this property to 0. |
+| [all](/signature/python-net/groupdocs.signature.domain/corners/all/) | The value for all corners. Changing any partial corner, such as the top right, sets this property to 0. |
 | [bottom_left](/signature/python-net/groupdocs.signature.domain/corners/bottom_left/) | The bottom left corner value. |
 | [bottom_right](/signature/python-net/groupdocs.signature.domain/corners/bottom_right/) | The bottom right corner value. |
 | [top_left](/signature/python-net/groupdocs.signature.domain/corners/top_left/) | The top left corner value. |

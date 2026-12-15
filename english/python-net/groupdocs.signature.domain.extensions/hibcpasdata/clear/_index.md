@@ -5,7 +5,7 @@ description: "Clears records list."
 type: docs
 url: /python-net/groupdocs.signature.domain.extensions/hibcpasdata/clear/
 is_root: false
-weight: 1060
+weight: 1020
 ---
 
 

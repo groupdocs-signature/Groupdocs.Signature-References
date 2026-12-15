@@ -5,7 +5,7 @@ description: "Writes a trace message providing generally useful information abou
 type: docs
 url: /python-net/groupdocs.signature.logging/ilogger/trace/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 
@@ -21,6 +21,15 @@ def trace(self, message):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | message | `str` | The trace message. |
+
+### Aliases
+
+These names call `trace` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `trace_file` | `trace_file(message)` |
+| `trace_string` | `trace_string(message)` |
 
 ### See Also
 * class [`ILogger`](/signature/python-net/groupdocs.signature.logging/ilogger/)

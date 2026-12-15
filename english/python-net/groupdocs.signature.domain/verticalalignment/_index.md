@@ -5,7 +5,7 @@ description: "VerticalAlignment enum — GroupDocs.Signature for Python via .NET
 type: docs
 url: /python-net/groupdocs.signature.domain/verticalalignment/
 is_root: false
-weight: 830
+weight: 840
 ---
 
 

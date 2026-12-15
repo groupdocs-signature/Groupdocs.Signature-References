@@ -5,7 +5,7 @@ description: "Document ZIP archive (.zip) is an archive file format that support
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/zip/
 is_root: false
-weight: 3610
+weight: 3620
 ---
 
 

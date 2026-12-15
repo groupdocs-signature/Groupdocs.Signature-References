@@ -5,7 +5,7 @@ description: "Verifies the document signatures with given VerifyOptions data."
 type: docs
 url: /python-net/groupdocs.signature/signature/verify/
 is_root: false
-weight: 1270
+weight: 1090
 ---
 
 
@@ -13,8 +13,7 @@ weight: 1270
 
 Verifies the document signatures with given VerifyOptions data.
 
-More about electronically signed documents verification using GroupDocs.Signature:
-- [How to verify document is electronically signed in C#](https://docs.groupdocs.com/display/signaturenet/Verify+document+for+signatures)
+- More about electronically signed documents verification using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/verify-document-for-signatures/
 
 ```python
 def verify(self, verify_options):
@@ -25,7 +24,7 @@ def verify(self, verify_options):
 | :- | :- | :- |
 | verify_options | `VerifyOptions` | The signature verification options. |
 
-**Returns:** VerificationResult: Result of the verification. The `is_valid` property is True if verification succeeded.
+**Returns:** VerificationResult. The `is_valid` property of the result is `True` when the verification process succeeds.
 
 ### Example
 
@@ -33,11 +32,13 @@ def verify(self, verify_options):
 from groupdocs.signature import Signature
 from groupdocs.signature.options import TextVerifyOptions
 
+
 def verify_text_signature():
     with Signature("signed.pdf") as signature:
         options = TextVerifyOptions("John Smith")
         result = signature.verify(options)
         print(f"Document is signed by John Smith: {result.is_valid}")
+
 
 if __name__ == "__main__":
     verify_text_signature()
@@ -47,9 +48,7 @@ if __name__ == "__main__":
 
 Verifies the document signatures using the provided verification options and filters the results based on the specified predicate.
 
-Learn more
-
-- More about electronically signed documents verification using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Verify+document+for+signatures
+- More about electronically signed documents verification using GroupDocs.Signature: How to verify document is electronically signed https://docs.groupdocs.com/signature/python-net/verify-document-for-signatures/
 
 ```python
 def verify(self, verify_options, predicate):
@@ -59,9 +58,9 @@ def verify(self, verify_options, predicate):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | verify_options | `VerifyOptions` | The signature verification options. |
-| predicate | `Func[BaseSignature, bool]` | The filter predicate to determine which signatures should be verified. |
+| predicate | `Func[BaseSignature, bool]` | A callable that receives a `BaseSignature` and returns `bool`, used to filter which signatures should be verified. |
 
-**Returns:** list[BaseSignature]: Instances that satisfy the provided predicate.
+**Returns:** list[BaseSignature]: Signatures that satisfy the provided predicate.
 
 ### Example
 
@@ -72,8 +71,8 @@ from groupdocs.signature.options import TextVerifyOptions
 def verify_text_signature():
     with Signature("signed.pdf") as signature:
         options = TextVerifyOptions("John Smith")
-        result = signature.verify(options, lambda s: True)
-        print(f"Document is signed by John Smith: {result.is_valid}")
+        signatures = signature.verify(options, lambda s: True)
+        print(f"Found {len(signatures)} matching signature(s).")
 
 if __name__ == "__main__":
     verify_text_signature()
@@ -81,9 +80,11 @@ if __name__ == "__main__":
 
 ## verify {#verify_options_list}
 
-Verifies the document signatures with a list of VerifyOptions data.
+Verifies the document signatures with list of VerifyOptions data.
 
-More about electronically signed documents verification using GroupDocs.Signature: [How to verify document is electronically signed in C#](https://docs.groupdocs.com/display/signaturenet/Verify+document+for+signatures).
+Learn more
+
+- More about electronically signed documents verification using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/verify-document-for-signatures/
 
 ```python
 def verify(self, verify_options_list):
@@ -94,7 +95,7 @@ def verify(self, verify_options_list):
 | :- | :- | :- |
 | verify_options_list | `List[VerifyOptions]` | The signature verification options collection. Instance of `GroupDocs.Signature.Options.VerifyOptionsCollection`. |
 
-**Returns:** VerificationResult: The verification result. The `IsValid` property is True if the verification process was successful.
+**Returns:** VerificationResult: Instance of `VerificationResult`. Property `VerificationResult.is_valid` returns True if verification process was successful.
 
 ### Example
 
@@ -116,9 +117,7 @@ if __name__ == "__main__":
 
 Verifies document signatures using the provided verification options and filters the results with the given predicate.
 
-The method first searches for signatures matching the verification options, filters them using the predicate, and then verifies only those filtered signatures.
-
-- Learn more: More about electronically signed documents verification using GroupDocs.Signature: How to verify document is electronically signed in C#.
+- More about electronically signed documents verification using GroupDocs.Signature: [How to verify document is electronically signed in C#](https://docs.groupdocs.com/signature/python-net/verify-document-for-signatures/)
 
 ```python
 def verify(self, verify_options_list, predicate):
@@ -130,23 +129,16 @@ def verify(self, verify_options_list, predicate):
 | verify_options_list | `List[VerifyOptions]` | The signature verification options collection. |
 | predicate | `Func[BaseSignature, bool]` | The filter predicate to determine which signatures should be verified. |
 
-**Returns:** list[BaseSignature]: List of signatures that satisfy the provided predicate.
+**Returns:** list[`BaseSignature`]: List of signatures that satisfy the provided predicate.
 
-### Example
+### Aliases
 
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import TextVerifyOptions
+These names call `verify` too, limited to the overloads listed.
 
-def verify_text_signature():
-    with Signature("signed.pdf") as signature:
-        options = TextVerifyOptions("John Smith")
-        result = signature.verify([options], lambda s: s.text == "John Smith")
-        print(f"Document is signed by John Smith: {result[0].is_valid}")
-
-if __name__ == "__main__":
-    verify_text_signature()
-```
+| Alias | Accepts |
+| :- | :- |
+| `verify_verify_options` | `verify_verify_options(verify_options)`<br>`verify_verify_options(verify_options, predicate)` |
+| `verify_list` | `verify_list(verify_options_list)`<br>`verify_list(verify_options_list, predicate)` |
 
 ### See Also
 * class [`Signature`](/signature/python-net/groupdocs.signature/signature/)

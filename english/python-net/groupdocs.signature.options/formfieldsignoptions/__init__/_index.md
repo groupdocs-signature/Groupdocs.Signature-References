@@ -18,16 +18,6 @@ def __init__(self):
     ...
 ```
 
-### Example
-
-```python
-from groupdocs.signature.options import FormFieldSignOptions
-from groupdocs.signature.domain import TextFormFieldSignature
-
-text_field = TextFormFieldSignature("FieldText", "Value1")
-options = FormFieldSignOptions(text_field)
-```
-
 ## __init__ {#signature}
 
 Initializes a new instance of the PdfFormFieldSignOptions class with FormField signature.

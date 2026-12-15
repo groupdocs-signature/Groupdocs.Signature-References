@@ -18,7 +18,7 @@ def clone(self):
     ...
 ```
 
-**Returns:** Returns cloned PDF digital signature instance.
+**Returns:** PdfDigitalSignature: Cloned PDF digital signature instance.
 
 ### See Also
 * class [`PdfDigitalSignature`](/signature/python-net/groupdocs.signature.domain/pdfdigitalsignature/)

@@ -5,7 +5,7 @@ description: "Represents the result of searching for signatures in a specified d
 type: docs
 url: /python-net/groupdocs.signature.domain/searchresult/
 is_root: false
-weight: 590
+weight: 600
 ---
 
 
@@ -25,7 +25,7 @@ The SearchResult type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [destin_document_size](/signature/python-net/groupdocs.signature.domain/searchresult/destin_document_size/) | The destination document size, which is always 0 for the Search method. |
-| [failed](/signature/python-net/groupdocs.signature.domain/searchresult/failed/) | The list of signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/) that failed the search process by search criteria. |
+| [failed](/signature/python-net/groupdocs.signature.domain/searchresult/failed/) | The list of [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/) objects that failed the search process by the given criteria. |
 | [processing_time](/signature/python-net/groupdocs.signature.domain/searchresult/processing_time/) | The execution time of the search process in milliseconds. |
 | [signatures](/signature/python-net/groupdocs.signature.domain/searchresult/signatures/) | The list of found signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/). |
 | [source_document_size](/signature/python-net/groupdocs.signature.domain/searchresult/source_document_size/) | The source document size. |

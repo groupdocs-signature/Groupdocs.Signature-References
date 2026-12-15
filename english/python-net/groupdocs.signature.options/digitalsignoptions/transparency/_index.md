@@ -1,7 +1,7 @@
 ---
 title: transparency property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The transparency of the digital signature, ranging from 0.0 to 1.0."
+description: "The transparency of the digital signature, ranging from 0.0 to 1.0 (default is 0)."
 type: docs
 url: /python-net/groupdocs.signature.options/digitalsignoptions/transparency/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2210
 
 ## transparency property
 
-The transparency of the digital signature, ranging from 0.0 to 1.0. Default is 0.
+The transparency of the digital signature, ranging from 0.0 to 1.0 (default is 0).
 
 ### Definition:
 ```python

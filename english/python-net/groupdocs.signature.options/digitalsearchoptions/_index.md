@@ -15,8 +15,7 @@ Represents search options for Digital signatures.
 
 Learn more
 
-- Basic usage of search for Digital electronic signature by GroupDocs.Signature: How to eSearch Digital signatures in a document (https://docs.groupdocs.com/display/signaturenet/Search+for+Digital+e-signatures)
-- Advanced usage of settings of search for Digital electronic signature with GroupDocs.Signature: Advanced usage of eSearch Digital signatures in a document and additional settings (https://docs.groupdocs.com/display/signaturenet/Advanced+search+for+Digital+signatures)
+- Basic usage of search for Digital electronic signature by GroupDocs.Signature: How to eSearch Digital signatures in a document (https://docs.groupdocs.com/signature/python-net/search-for-digital-e-signatures/)
 
 The DigitalSearchOptions type exposes the following members:
 
@@ -28,8 +27,8 @@ The DigitalSearchOptions type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
-| [comments](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/comments/) | The comments of the digital signature to search. |
-| [issuer_name](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/issuer_name/) | The distinguished name of the certificate issuer to search for when the value is not empty. |
+| [comments](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/comments/) | The comments of a digital signature to search. |
+| [issuer_name](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/issuer_name/) | The distinguished name of the certificate issuer to search for when a non‑empty value is provided. |
 | [sign_date_time_from](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/sign_date_time_from/) | The date and time range of Digital signature to search. Nullable value will be ignored. |
 | [sign_date_time_to](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/sign_date_time_to/) | The end of the date and time range of digital signatures to search. A null value will be ignored. |
 | [subject_name](/signature/python-net/groupdocs.signature.options/digitalsearchoptions/subject_name/) | The distinguished subject name of the certificate to search for when a non‑empty value is provided. |

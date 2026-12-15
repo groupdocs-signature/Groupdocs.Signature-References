@@ -30,8 +30,8 @@ The PdfTextStickerAppearance type exposes the following members:
 | :- | :- |
 | [contents](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/contents/) | The contents of the pop-up window. |
 | [icon](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/icon/) | The icon of the sticker. |
-| [opened](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/opened/) | The sticker pop-up window will be opened by default. |
-| [subject](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/subject/) | The subject. |
+| [opened](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/opened/) | The sticker pop-up window is opened by default when this property is set to True. |
+| [subject](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/subject/) | The subject of the PDF text sticker appearance. |
 | [title](/signature/python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/title/) | The title of the pop-up window. |
 
 ### Fields

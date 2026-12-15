@@ -5,7 +5,7 @@ description: "CreateDocPageStream.invoke method — GroupDocs.Signature for Pyth
 type: docs
 url: /python-net/groupdocs.signature.options/createdocpagestream/invoke/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 
@@ -19,6 +19,14 @@ def invoke(self, page_data):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | page_data | `PreviewPageData` |  |
+
+### Aliases
+
+These names call `invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `invoke_preview_page_data` | `invoke_preview_page_data(page_data)` |
 
 ### See Also
 * class [`CreateDocPageStream`](/signature/python-net/groupdocs.signature.options/createdocpagestream/)

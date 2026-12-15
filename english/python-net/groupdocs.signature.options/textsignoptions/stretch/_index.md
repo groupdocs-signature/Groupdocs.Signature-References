@@ -1,7 +1,7 @@
 ---
 title: stretch property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The stretch mode on document page."
+description: "The stretch mode on the document page."
 type: docs
 url: /python-net/groupdocs.signature.options/textsignoptions/stretch/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2200
 
 ## stretch property
 
-The stretch mode on document page.
+The stretch mode on the document page.
 
 ### Definition:
 ```python

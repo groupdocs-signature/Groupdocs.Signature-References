@@ -23,7 +23,7 @@ The HIBCLICCombinedData type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibcliccombineddata/clone/) | Creates a copy of this object. |
+| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibcliccombineddata/clone/) | Returns a copy of this object. |
 
 ### Properties
 | Property | Description |

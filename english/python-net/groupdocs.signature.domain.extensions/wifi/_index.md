@@ -24,7 +24,6 @@ The WiFi type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/wifi/equals/#obj) | Compares WiFi properties with another WiFi object. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/wifi/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/wifi/get_hash_code/) | Returns the hash code for the WiFi object. |
 
 ### Properties

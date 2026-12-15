@@ -5,7 +5,7 @@ description: "Computes a hash code for the BarcodeType."
 type: docs
 url: /python-net/groupdocs.signature.domain/barcodetype/get_hash_code/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 

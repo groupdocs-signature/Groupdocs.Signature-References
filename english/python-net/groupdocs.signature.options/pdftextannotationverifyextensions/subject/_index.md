@@ -13,7 +13,7 @@ weight: 2020
 
 The subject of the text annotation to be verified.
 
-It is not verified if it equals an empty string or None.
+Verification is skipped if the value is an empty string or None.
 
 ### Definition:
 ```python

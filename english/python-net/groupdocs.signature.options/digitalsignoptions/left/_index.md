@@ -1,7 +1,7 @@
 ---
 title: left property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The left X position of the signature area on the document page in measure units (pixels, percents, or millimeters as defined by MeasureType.locationmeasuretype)."
+description: "The left X position of the signature area on the document page in measure units (pixels, percents, or millimeters as defined by MeasureType.location_measure_type)."
 type: docs
 url: /python-net/groupdocs.signature.options/digitalsignoptions/left/
 is_root: false

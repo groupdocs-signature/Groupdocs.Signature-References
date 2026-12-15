@@ -5,7 +5,7 @@ description: "WordProcessingTextSignatureImplementation enum — GroupDocs.Signa
 type: docs
 url: /python-net/groupdocs.signature.domain/wordprocessingtextsignatureimplementation/
 is_root: false
-weight: 860
+weight: 870
 ---
 
 

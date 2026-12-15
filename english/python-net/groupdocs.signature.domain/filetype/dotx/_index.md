@@ -5,7 +5,7 @@ description: "Word Open XML Document Template (.dotx) are template files created
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/dotx/
 is_root: false
-weight: 3510
+weight: 3520
 ---
 
 

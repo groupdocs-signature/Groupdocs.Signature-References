@@ -14,8 +14,8 @@ Main GroupDocs.Signature namespace with top-level API classes.
 ### Classes
 | Class | Description |
 | :- | :- |
-| [`License`](/signature/python-net/groupdocs.signature/license/) | Manages GroupDocs.Signature licensing. |
-| [`Metered`](/signature/python-net/groupdocs.signature/metered/) | Manages metered (pay-per-use) licensing. |
+| [`License`](/signature/python-net/groupdocs.signature/license/) | Provides methods to license the component. |
+| [`Metered`](/signature/python-net/groupdocs.signature/metered/) | Provides methods for applying Metered license. |
 | [`ProcessCompleteEventArgs`](/signature/python-net/groupdocs.signature/processcompleteeventargs/) | Provides data on complete event of signing, verification and search processes. |
 | [`ProcessCompleteEventHandler`](/signature/python-net/groupdocs.signature/processcompleteeventhandler/) | Represents a method delegate that handles process completion events for signing, verification, and search. |
 | [`ProcessEventArgs`](/signature/python-net/groupdocs.signature/processeventargs/) | Provides data for different events of signature, verification, and search processes. |
@@ -23,8 +23,8 @@ Main GroupDocs.Signature namespace with top-level API classes.
 | [`ProcessProgressEventHandler`](/signature/python-net/groupdocs.signature/processprogresseventhandler/) | Represents a method delegate that handles progress events for signing, verification, and search. |
 | [`ProcessStartEventArgs`](/signature/python-net/groupdocs.signature/processstarteventargs/) | Provides data for the start event of signing, verification, and search processes. |
 | [`ProcessStartEventHandler`](/signature/python-net/groupdocs.signature/processstarteventhandler/) | Represents a method delegate that handles process start events for signing, verification, and search. |
-| [`Signature`](/signature/python-net/groupdocs.signature/signature/) | Represents main class that controls document signing process. |
-| [`SignatureSettings`](/signature/python-net/groupdocs.signature/signaturesettings/) | Represents settings for customizing [`Signature`](/signature/python-net/groupdocs.signature/signature/) behavior. |
+| [`Signature`](/signature/python-net/groupdocs.signature/signature/) | Represents the main class that controls the document signing process. |
+| [`SignatureSettings`](/signature/python-net/groupdocs.signature/signaturesettings/) | Defines settings for customizing [`Signature`](/signature/python-net/groupdocs.signature/signature/) behavior. |
 
 ### Exceptions
 | Exception | Description |

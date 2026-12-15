@@ -25,7 +25,7 @@ The PdfTextStickerVerifyExtensions type exposes the following members:
 | :- | :- |
 | [contents](/signature/python-net/groupdocs.signature.options/pdftextstickerverifyextensions/contents/) | The contents of the sticker to be verified. |
 | [icon](/signature/python-net/groupdocs.signature.options/pdftextstickerverifyextensions/icon/) | The icon of the sticker to be verified. The value will not be verified if it equals None. |
-| [subject](/signature/python-net/groupdocs.signature.options/pdftextstickerverifyextensions/subject/) | The subject of the sticker to be verified. |
+| [subject](/signature/python-net/groupdocs.signature.options/pdftextstickerverifyextensions/subject/) | The subject of the sticker to be verified. The value will not be verified if it equals an empty string or None. |
 | [title](/signature/python-net/groupdocs.signature.options/pdftextstickerverifyextensions/title/) | The title of the sticker to be verified. The value is ignored during verification if it is an empty string or None. |
 
 ### See Also

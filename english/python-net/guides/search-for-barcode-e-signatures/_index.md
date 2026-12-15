@@ -59,8 +59,8 @@ if __name__ == "__main__":
 {{< tab "search-barcodes.txt" >}}  
 ```text
 Found 2 barcode signature(s)
-Page 1: Code128 barcode '123456789012' at (400, 375), size 170x45
-Page 1: Code39 barcode 'JS-2026' at (400, 430), size 170x45
+Page 1: Code128 barcode 'HL2027014' at (100, 505), size 200x50
+Page 1: Code39 barcode 'HL-2027-014' at (100, 565), size 200x50
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/search-for-electronic-signatures-in-document/search-for-barcode-e-signatures/search_barcodes/search-barcodes.txt)
 {{< /tab >}}
@@ -88,9 +88,9 @@ def search_barcodes_with_filters():
         # Search the first page only
         options.all_pages = False
         options.page_number = 1
-        # Return only Code 128 barcodes whose text starts with "1234"
+        # Return only Code 128 barcodes whose text starts with "HL2027"
         options.encode_type = BarcodeTypes.CODE128
-        options.text = "1234"
+        options.text = "HL2027"
         options.match_type = TextMatchType.STARTS_WITH
 
         result = signature.search([options])
@@ -111,26 +111,22 @@ if __name__ == "__main__":
 {{< tab "search-barcodes-with-filters.txt" >}}  
 ```text
 Found 1 matching barcode signature(s)
-Page 1: Code128 barcode '123456789012'
+Page 1: Code128 barcode 'HL2027014'
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/search-for-electronic-signatures-in-document/search-for-barcode-e-signatures/search_barcodes_with_filters/search-barcodes-with-filters.txt)
 {{< /tab >}}
 {{< /tabs >}}
 
-## Additional Resources
+## More Resources
 
 ### GitHub Examples
 
-You may easily run the code above and see the feature in action in our examples:
+You may easily run the code above and see the feature in action in our GitHub examples:
 
-* [GroupDocs.Signature for Python via .NET Examples](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET)
-* [GroupDocs.Signature for Python via .NET Plugins](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET-Plugins)
-* [GroupDocs.Signature for Python via .NET Showcase Apps](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET-Showcase)
+* [GroupDocs.Signature for Python via .NET examples](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET)
 
 ### Free Online Apps
 
-Along with full Python library we provide simple but powerful free Apps.
+Along with the full-featured Python library, we provide simple but powerful free online apps.
 
-You are welcome to search for barcode signatures in documents with our free online apps:
-
-* [Search for Barcode Signatures Online](https://products.groupdocs.app/signature/family)
+To sign PDF, Word, Excel, PowerPoint, and other documents you can use the online apps from the **[GroupDocs.Signature App Product Family](https://products.groupdocs.app/signature/family)**.

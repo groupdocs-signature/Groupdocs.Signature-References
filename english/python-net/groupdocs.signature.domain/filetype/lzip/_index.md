@@ -5,7 +5,7 @@ description: "LZip compressed archive (.lz) compressing files with a high compre
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/lzip/
 is_root: false
-weight: 3650
+weight: 3660
 ---
 
 

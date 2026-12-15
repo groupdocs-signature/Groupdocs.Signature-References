@@ -5,7 +5,7 @@ description: "Rich Text Format File (.rtf) represents a method of encoding forma
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/rtf/
 is_root: false
-weight: 3530
+weight: 3540
 ---
 
 

@@ -24,5 +24,13 @@ def equals(self, obj):
 
 **Returns:** bool: True if properties of objects are equal.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`Corners`](/signature/python-net/groupdocs.signature.domain/corners/)

@@ -23,5 +23,15 @@ def begin_invoke(self, preview_options, signature_stream, callback, object):
 | callback | `System.AsyncCallback` |  |
 | object | `Any` |  |
 
+### Aliases
+
+These names call `begin_invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `begin_invoke_preview_signature_options` | `begin_invoke_preview_signature_options(preview_options, signature_stream, callback, object)` |
+| `begin_invoke_stream` | `begin_invoke_stream(preview_options, signature_stream, callback, object)` |
+| `begin_invoke_streams` | `begin_invoke_streams(preview_options, signature_stream, callback, object)` |
+
 ### See Also
 * class [`ReleaseSignatureStream`](/signature/python-net/groupdocs.signature.options/releasesignaturestream/)

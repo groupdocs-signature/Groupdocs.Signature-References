@@ -14,8 +14,7 @@ weight: 10
 Represents search options for Barcode signatures.
 
 Learn more:
-- Basic usage of search for Barcode electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+Barcode+e-signatures
-- Advanced usage of settings of search for Barcode electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Advanced+search+for+Barcode+signatures
+- Basic usage of search for Barcode electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-barcode-e-signatures/
 
 The BarcodeSearchOptions type exposes the following members:
 

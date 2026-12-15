@@ -11,7 +11,9 @@ weight: 2020
 
 ## certificate_stream property
 
-The digital certificate stream. If this property is specified it is always used instead of CertificateFilePath.
+The digital certificate stream.
+
+If this property is specified it is always used instead of `CertificateFilePath`.
 
 ### Definition:
 ```python

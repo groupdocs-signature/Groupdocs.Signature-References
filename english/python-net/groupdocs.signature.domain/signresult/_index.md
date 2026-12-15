@@ -5,7 +5,7 @@ description: "Represents the result of the signing process for a document with n
 type: docs
 url: /python-net/groupdocs.signature.domain/signresult/
 is_root: false
-weight: 610
+weight: 620
 ---
 
 

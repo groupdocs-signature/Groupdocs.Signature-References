@@ -18,7 +18,5 @@ def clone(self):
     ...
 ```
 
-**Returns:** Mailmark2D: A copy of this Mailmark2D object.
-
 ### See Also
 * class [`Mailmark2D`](/signature/python-net/groupdocs.signature.domain.extensions/mailmark2d/)

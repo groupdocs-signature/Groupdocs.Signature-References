@@ -61,11 +61,11 @@ def __init__(self, file_format, overwrite_existing_file):
 ### Example
 
 ```python
-from groupdocs.signature.options import PdfSaveOptions
 from groupdocs.signature.domain import PdfSaveFileFormat
+from groupdocs.signature.options import PdfSaveOptions
 
-# Create save options with PDF format and allow overwriting existing files
-save_options = PdfSaveOptions(fileFormat=PdfSaveFileFormat.PDF, overwriteExistingFile=True)
+# Save as PDF and allow overwriting an existing file
+save_options = PdfSaveOptions(PdfSaveFileFormat.PDF, True)
 ```
 
 ### See Also

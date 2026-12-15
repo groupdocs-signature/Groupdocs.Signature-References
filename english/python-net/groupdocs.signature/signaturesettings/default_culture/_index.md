@@ -11,7 +11,7 @@ weight: 2010
 
 ## default_culture property
 
-The default culture used during document processing. The default value is "en-US".
+The default culture used during document processing. Default value is "en-US".
 
 ### Definition:
 ```python

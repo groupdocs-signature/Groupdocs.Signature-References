@@ -39,5 +39,13 @@ with Signature("sample.pdf") as signature:
     print(f"Signed with {len(result.succeeded)} metadata signature(s)")
 ```
 
+### Aliases
+
+These names call `add` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_metadata_signature` | `add_metadata_signature(metadata_signature)` |
+
 ### See Also
 * class [`MetadataSignOptions`](/signature/python-net/groupdocs.signature.options/metadatasignoptions/)

@@ -5,7 +5,7 @@ description: "OpenDocument Text Document (.odt) are type of documents created wi
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/odt/
 is_root: false
-weight: 3550
+weight: 3560
 ---
 
 

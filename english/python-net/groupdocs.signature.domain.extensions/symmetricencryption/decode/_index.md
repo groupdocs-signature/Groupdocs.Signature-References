@@ -24,5 +24,14 @@ def decode(self, source):
 
 **Returns:** str: Decrypted string.
 
+### Aliases
+
+These names call `decode` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `decode_file` | `decode_file(source)` |
+| `decode_string` | `decode_string(source)` |
+
 ### See Also
 * class [`SymmetricEncryption`](/signature/python-net/groupdocs.signature.domain.extensions/symmetricencryption/)

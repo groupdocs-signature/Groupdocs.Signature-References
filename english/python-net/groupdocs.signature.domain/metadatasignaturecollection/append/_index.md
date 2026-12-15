@@ -5,7 +5,7 @@ description: "MetadataSignatureCollection.append method — GroupDocs.Signature 
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignaturecollection/append/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

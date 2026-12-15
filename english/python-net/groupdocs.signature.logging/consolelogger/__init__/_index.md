@@ -18,5 +18,20 @@ def __init__(self):
     ...
 ```
 
+### Example
+
+```python
+from groupdocs.signature import Signature, SignatureSettings
+from groupdocs.signature.logging import ConsoleLogger, LogLevel
+from groupdocs.signature.options import TextSignOptions
+
+settings = SignatureSettings(ConsoleLogger())
+settings.log_level = LogLevel.WARNING | LogLevel.ERROR
+
+with Signature("sample.pdf", settings) as signature:
+    result = signature.sign("signed.pdf", TextSignOptions("John Smith"))
+    print(f"Signatures added: {len(result.succeeded)}")
+```
+
 ### See Also
 * class [`ConsoleLogger`](/signature/python-net/groupdocs.signature.logging/consolelogger/)

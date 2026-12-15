@@ -14,8 +14,7 @@ weight: 250
 Represents the Image signature options.
 
 Learn more:
-- Basic usage of creating Image electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/eSign+document+with+Image+signature
-- Advanced usage of settings of Image electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Sign+document+with+Image+signature+-+advanced
+- Basic usage of creating Image electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/esign-document-with-image-signature/
 
 The ImageSignOptions type exposes the following members:
 

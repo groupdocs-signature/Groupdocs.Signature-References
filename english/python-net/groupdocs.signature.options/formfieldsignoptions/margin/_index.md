@@ -1,7 +1,7 @@
 ---
 title: margin property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The default space between the image and document edges (applies when horizontal or vertical alignment is set)."
+description: "The space that is specified by default between Image and Document edges (works if horizontal or vertical alignment is specified)."
 type: docs
 url: /python-net/groupdocs.signature.options/formfieldsignoptions/margin/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2050
 
 ## margin property
 
-The default space between the image and document edges (applies when horizontal or vertical alignment is set).
+The space that is specified by default between Image and Document edges (works if horizontal or vertical alignment is specified).
 
 ### Definition:
 ```python

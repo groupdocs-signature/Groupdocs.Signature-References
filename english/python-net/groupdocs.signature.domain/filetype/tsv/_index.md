@@ -5,7 +5,7 @@ description: "Tab Separated Values File (.tsv) represents data separated with ta
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/tsv/
 is_root: false
-weight: 3440
+weight: 3450
 ---
 
 

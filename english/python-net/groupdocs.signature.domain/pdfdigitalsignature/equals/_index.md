@@ -24,5 +24,13 @@ def equals(self, obj):
 
 **Returns:** bool: True if the passed signature object has the same type and all its properties are equal to this instance's properties.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`PdfDigitalSignature`](/signature/python-net/groupdocs.signature.domain/pdfdigitalsignature/)

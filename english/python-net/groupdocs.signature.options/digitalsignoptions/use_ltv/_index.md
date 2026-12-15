@@ -1,7 +1,7 @@
 ---
 title: use_ltv property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The LTV (Long Term Validation) validation flag."
+description: "The ltv (Long Term Validation) validation flag."
 type: docs
 url: /python-net/groupdocs.signature.options/digitalsignoptions/use_ltv/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2220
 
 ## use_ltv property
 
-The LTV (Long Term Validation) validation flag.
+The ltv (Long Term Validation) validation flag.
 
 ### Definition:
 ```python

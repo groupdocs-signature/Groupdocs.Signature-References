@@ -5,7 +5,7 @@ description: "SpreadsheetSaveFileFormat enum — GroupDocs.Signature for Python 
 type: docs
 url: /python-net/groupdocs.signature.domain/spreadsheetsavefileformat/
 is_root: false
-weight: 650
+weight: 660
 ---
 
 

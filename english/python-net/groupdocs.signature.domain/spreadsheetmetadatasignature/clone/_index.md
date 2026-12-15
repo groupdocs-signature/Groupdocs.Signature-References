@@ -35,5 +35,13 @@ def clone(self, value):
 
 **Returns:** SpreadsheetMetadataSignature: Cloned Metadata Signature instance.
 
+### Aliases
+
+These names call `clone` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `clone_object` | `clone_object(value)` |
+
 ### See Also
 * class [`SpreadsheetMetadataSignature`](/signature/python-net/groupdocs.signature.domain/spreadsheetmetadatasignature/)

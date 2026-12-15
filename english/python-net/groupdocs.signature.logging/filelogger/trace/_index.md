@@ -1,17 +1,17 @@
 ---
 title: trace method
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Writes trace message to the console."
+description: "Writes a trace message to the console."
 type: docs
 url: /python-net/groupdocs.signature.logging/filelogger/trace/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 
 ## trace {#message}
 
-Writes trace message to the console.
+Writes a trace message to the console.
 
 Trace log messages provide generally useful information about application flow.
 
@@ -26,7 +26,16 @@ def trace(self, message):
 
 | Raises | Description |
 | :- | :- |
-| `ValueError` | Raised when `message` is None. |
+| `ValueError` | If `message` is None. |
+
+### Aliases
+
+These names call `trace` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `trace_file` | `trace_file(message)` |
+| `trace_string` | `trace_string(message)` |
 
 ### See Also
 * class [`FileLogger`](/signature/python-net/groupdocs.signature.logging/filelogger/)

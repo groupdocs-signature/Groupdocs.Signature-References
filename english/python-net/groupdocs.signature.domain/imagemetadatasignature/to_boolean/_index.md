@@ -5,7 +5,7 @@ description: "Converts the metadata signature value to a boolean."
 type: docs
 url: /python-net/groupdocs.signature.domain/imagemetadatasignature/to_boolean/
 is_root: false
-weight: 1060
+weight: 1040
 ---
 
 

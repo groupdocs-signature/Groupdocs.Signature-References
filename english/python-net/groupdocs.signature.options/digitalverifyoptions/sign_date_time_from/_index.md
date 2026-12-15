@@ -11,7 +11,7 @@ weight: 2100
 
 ## sign_date_time_from property
 
-The start of the date and time range of the digital signature to validate. A None value will be ignored.
+The start of the date and time range of the digital signature to validate. Nullable value will be ignored.
 
 ### Definition:
 ```python

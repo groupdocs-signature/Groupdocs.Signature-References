@@ -23,7 +23,7 @@ The Background type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain/background/clone/) | Implements the IClonable interface. |
+| [clone](/signature/python-net/groupdocs.signature.domain/background/clone/) | Implements IClonable interface. |
 
 ### Properties
 | Property | Description |

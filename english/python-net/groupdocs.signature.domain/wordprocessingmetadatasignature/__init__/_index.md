@@ -22,19 +22,6 @@ def __init__(self, name):
 | :- | :- | :- |
 | name | `str` | WordProcessing Metadata Signature name. |
 
-### Example
-
-```python
-from datetime import datetime
-from groupdocs.signature.domain import WordProcessingMetadataSignature
-
-# Create metadata signatures with name and value
-author_sig = WordProcessingMetadataSignature("Author", "Mr. Sherlock Holmes")
-date_sig = WordProcessingMetadataSignature("DateCreated", datetime.now())
-id_sig = WordProcessingMetadataSignature("DocumentId", 123456)
-float_sig = WordProcessingMetadataSignature("SignatureId", 123.456)
-```
-
 ## __init__ {#name-value}
 
 Initializes a WordProcessing metadata signature with predefined values.

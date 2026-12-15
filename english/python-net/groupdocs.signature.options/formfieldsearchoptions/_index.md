@@ -14,8 +14,7 @@ weight: 170
 Represents search options for Form-field signatures.
 
 Learn more:
-- Basic usage of search for FormField electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+Form+Field+e-signatures
-- Advanced usage of settings of search for FormField electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Advanced+search+for+Form+Field+signatures
+- Basic usage of search for FormField electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-form-field-e-signatures/
 
 The FormFieldSearchOptions type exposes the following members:
 

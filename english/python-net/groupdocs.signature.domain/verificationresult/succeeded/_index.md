@@ -13,6 +13,8 @@ weight: 2060
 
 The list of successfully verified signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/).
 
+For PDF documents each one is described as search describes it, page number and position included.
+
 ### Definition:
 ```python
 @property

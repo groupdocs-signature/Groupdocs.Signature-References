@@ -5,7 +5,7 @@ description: "Represents a container for stamp types."
 type: docs
 url: /python-net/groupdocs.signature.domain/stamptypes/
 is_root: false
-weight: 710
+weight: 720
 ---
 
 

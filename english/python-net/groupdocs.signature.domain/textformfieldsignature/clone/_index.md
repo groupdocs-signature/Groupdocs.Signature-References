@@ -23,10 +23,11 @@ def clone(self):
 ### Example
 
 ```python
-    from groupdocs.signature.domain import PdfMetadataSignatures
+from groupdocs.signature.domain import PdfMetadataSignatures
 
-    new_sig = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
-    ```
+# Clone a metadata signature with a new value
+author_sig = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
+```
 
 ### See Also
 * class [`TextFormFieldSignature`](/signature/python-net/groupdocs.signature.domain/textformfieldsignature/)

@@ -1,17 +1,19 @@
 ---
 title: add_range method
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Adds a collection of metadata signatures."
+description: "Add a collection of metadata signatures."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignaturecollection/add_range/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
 ## add_range {#signatures}
 
-Adds a collection of metadata signatures.
+Add a collection of metadata signatures.
+
+Raises an exception if a signature name is not unique within the existing collection.
 
 ```python
 def add_range(self, signatures):
@@ -41,10 +43,16 @@ def sign_docx():
         ]
         options.signatures.add_range(signatures)
         result = signature.sign("signed.docx", options)
-        print(f"Signed with {len(result.succeeded)} metadata signature(s):")
-        for item in result.succeeded:
-            print(f"  {item.name}")
+        print(f"Signed with {len(result.succeeded)} metadata signature(s)")
 ```
+
+### Aliases
+
+These names call `add_range` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_range_ienumerable` | `add_range_ienumerable(signatures)` |
 
 ### See Also
 * class [`MetadataSignatureCollection`](/signature/python-net/groupdocs.signature.domain/metadatasignaturecollection/)

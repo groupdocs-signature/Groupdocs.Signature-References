@@ -5,7 +5,7 @@ description: "Contains radio-button input form field signature properties."
 type: docs
 url: /python-net/groupdocs.signature.domain/radiobuttonformfieldsignature/
 is_root: false
-weight: 580
+weight: 590
 ---
 
 
@@ -27,7 +27,6 @@ The RadioButtonFormFieldSignature type exposes the following members:
 | :- | :- |
 | [clone](/signature/python-net/groupdocs.signature.domain/radiobuttonformfieldsignature/clone/) | Clone FormField Signature instance. |
 | [equals](/signature/python-net/groupdocs.signature.domain/radiobuttonformfieldsignature/equals/#obj) | Compares this signature with another signature object. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/radiobuttonformfieldsignature/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/radiobuttonformfieldsignature/get_hash_code/) | Overrides the GetHashCode method. |
 
 ### Properties
@@ -42,7 +41,7 @@ The RadioButtonFormFieldSignature type exposes the following members:
 | [left](/signature/python-net/groupdocs.signature.domain/basesignature/left/) | The left position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [modified_on](/signature/python-net/groupdocs.signature.domain/basesignature/modified_on/) | The signature modification date. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [name](/signature/python-net/groupdocs.signature.domain/formfieldsignature/name/) | The unique form field name. (inherited from [`FormFieldSignature`](/signature/python-net/groupdocs.signature.domain/formfieldsignature/)) |
-| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page number where the signature was found. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
+| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page the signature was found on. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_id](/signature/python-net/groupdocs.signature.domain/basesignature/signature_id/) | The unique identifier of the signature, used to modify the signature in the document via update or delete operations. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_type](/signature/python-net/groupdocs.signature.domain/basesignature/signature_type/) | The type of signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [top](/signature/python-net/groupdocs.signature.domain/basesignature/top/) | The top position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |

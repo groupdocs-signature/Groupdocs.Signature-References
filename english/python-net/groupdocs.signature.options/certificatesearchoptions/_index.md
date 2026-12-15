@@ -13,10 +13,6 @@ weight: 60
 
 Represents search options for Certificate metadata signatures.
 
-Learn more
-
-- Advanced usage of settings of search for Metadata electronic signature with GroupDocs.Signature: Advanced search within Digital Certificate X509 documents (https://docs.groupdocs.com/display/signaturenet/advanced+search+certificate+documents)
-
 The CertificateSearchOptions type exposes the following members:
 
 ### Constructors

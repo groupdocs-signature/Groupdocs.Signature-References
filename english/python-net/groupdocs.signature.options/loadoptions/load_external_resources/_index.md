@@ -11,9 +11,9 @@ weight: 2020
 
 ## load_external_resources property
 
-The flag that determines whether the document loads external resources. This property is obsolete; use [`LoadOptions.SkipExternalResources`](/signature/python-net/groupdocs.signature.options/loadoptions/skip_external_resources/) instead, which has the opposite meaning.
+The flag that determines whether the document loads external resources. This property is obsolete; use [`LoadOptions.skip_external_resources`](/signature/python-net/groupdocs.signature.options/loadoptions/skip_external_resources/) instead, which has the opposite meaning.
 
-LoadExternalResources = True is equivalent to `SkipExternalResources` = False, and LoadExternalResources = False is equivalent to `SkipExternalResources` = True. The default value is False, meaning external resources are not loaded unless explicitly allowed.
+LoadExternalResources = True is the same as SkipExternalResources = False, and LoadExternalResources = False is the same as SkipExternalResources = True. The default value is now False: external resources are not loaded unless you allow them.
 
 ### Definition:
 ```python

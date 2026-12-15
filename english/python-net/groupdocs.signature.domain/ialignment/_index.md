@@ -19,7 +19,7 @@ The IAlignment type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [horizontal_alignment](/signature/python-net/groupdocs.signature.domain/ialignment/horizontal_alignment/) | The horizontal alignment of the image on a document page. |
-| [margin](/signature/python-net/groupdocs.signature.domain/ialignment/margin/) | The space that is specified by default between the image and document edges (applies when horizontal or vertical alignment is set). |
+| [margin](/signature/python-net/groupdocs.signature.domain/ialignment/margin/) | The default space between the image and document edges, used when horizontal or vertical alignment is specified. |
 | [margin_measure_type](/signature/python-net/groupdocs.signature.domain/ialignment/margin_measure_type/) | The margin measurement type (pixels, percents or millimeters). |
 | [vertical_alignment](/signature/python-net/groupdocs.signature.domain/ialignment/vertical_alignment/) | The vertical alignment of the image on a document page. |
 

@@ -5,7 +5,7 @@ description: "Converts the metadata signature value to a float."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignature/to_double/
 is_root: false
-weight: 1130
+weight: 1080
 ---
 
 
@@ -36,6 +36,14 @@ def to_double(self, provider):
 | provider | `System.IFormatProvider` | Format data provider to use with data conversion operations. |
 
 **Returns:** float: The metadata signature value as a float.
+
+### Aliases
+
+These names call `to_double` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `to_double_iformat_provider` | `to_double_iformat_provider(provider)` |
 
 ### See Also
 * class [`MetadataSignature`](/signature/python-net/groupdocs.signature.domain/metadatasignature/)

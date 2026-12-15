@@ -18,20 +18,5 @@ def clone(self):
     ...
 ```
 
-### Example
-
-```python
-from datetime import datetime
-from groupdocs.signature import Signature
-from groupdocs.signature.options import MetadataSignOptions
-from groupdocs.signature.domain import PdfMetadataSignatures
-
-with Signature("sample.pdf") as signature:
-    options = MetadataSignOptions()
-    # Clone a metadata signature with a new value
-    author_sig = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
-    options.signatures.add(author_sig)
-```
-
 ### See Also
 * class [`SignatureExtension`](/signature/python-net/groupdocs.signature.domain.extensions/signatureextension/)

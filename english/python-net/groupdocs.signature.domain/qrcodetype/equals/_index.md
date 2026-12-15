@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** bool: Result of comparison.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_qr_code_type` | `equals_qr_code_type(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`QrCodeType`](/signature/python-net/groupdocs.signature.domain/qrcodetype/)

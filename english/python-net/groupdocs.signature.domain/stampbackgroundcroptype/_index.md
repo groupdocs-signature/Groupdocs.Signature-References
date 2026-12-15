@@ -5,7 +5,7 @@ description: "StampBackgroundCropType enum — GroupDocs.Signature for Python vi
 type: docs
 url: /python-net/groupdocs.signature.domain/stampbackgroundcroptype/
 is_root: false
-weight: 670
+weight: 680
 ---
 
 

@@ -24,7 +24,6 @@ The Email type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/email/equals/#obj) | Determines whether the given Email object is equal to this instance. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/email/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/email/get_hash_code/) | Overrides GetHashCode method. |
 
 ### Properties

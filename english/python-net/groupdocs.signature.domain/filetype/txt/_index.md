@@ -5,7 +5,7 @@ description: "Plain Text File (.txt) represents a text document that contains pl
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/txt/
 is_root: false
-weight: 3540
+weight: 3550
 ---
 
 

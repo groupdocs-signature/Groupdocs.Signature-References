@@ -31,15 +31,15 @@ The stream returned by the create function is closed automatically as soon as th
 
 GroupDocs.Signature calls the create function once for each page and writes the page image into the stream it returns: a writable file object, an `io.BytesIO`, or a .NET stream. The `page_data` argument is a [PreviewPageData](https://reference.groupdocs.com/signature/python-net/groupdocs.signature.options/previewpagedata/) object with the `page_number`, the `file_name` of the document and the `preview_format`.
 
-Page numbers are 0-based: `page_data.page_number` is `0` for the first page of the document.
+Page numbers start at 1: `page_data.page_number` is `1` for the first page of the document, as in sign options and search results.
 
 ```python
 def create_page_stream(page_data):
-    # 0-based: preview_page_0.png is the first page
+    # preview_page_1.png is the first page
     return open(f"preview_page_{page_data.page_number}.png", "wb")
 ```
 
-When you preview an archive, the function is called for the pages of every document in it. Page numbers start at `0` again for each document, so use `page_data.file_name` as well when you name the images.
+When you preview an archive, the function is called for the pages of every document in it. Page numbers start again for each document, so use `page_data.file_name` as well when you name the images.
 
 ## ReleasePageStream delegate implementation
 
@@ -60,9 +60,9 @@ from groupdocs.signature import Signature
 from groupdocs.signature.options import PreviewOptions
 
 def create_page_stream(page_data):
-    # Page numbers are 0-based: preview_page_0.png is the first page
+    # Page numbers start at 1: preview_page_1.png is the first page
     image_name = f"preview_page_{page_data.page_number}.png"
-    print(f"Saving page {page_data.page_number + 1} to {image_name}")
+    print(f"Saving page {page_data.page_number} to {image_name}")
     return open(image_name, "wb")
 
 def generate_document_preview():
@@ -84,8 +84,8 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "generate-document-preview-outputs.zip" >}}  
 ```text
-preview_page_0.png (75 KB)
-preview_page_1.png (64 KB)
+preview_page_1.png (46 KB)
+preview_page_2.png (62 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-document-pages-preview/generate_document_preview/generate-document-preview-outputs.zip)
 {{< /tab >}}
@@ -132,8 +132,8 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "generate-document-preview-from-stream.txt" >}}  
 ```text
-Page 0: 276044 bytes of JPEG
-Page 1: 224194 bytes of JPEG
+Page 1: 149506 bytes of JPEG
+Page 2: 253668 bytes of JPEG
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-document-pages-preview/generate_document_preview_from_stream/generate-document-preview-from-stream.txt)
 {{< /tab >}}
@@ -141,7 +141,7 @@ Page 1: 224194 bytes of JPEG
 
 ## Generate preview of particular pages
 
-Set `page_numbers` to preview only some pages. The numbers are 0-based, so `[1]` selects the second page.
+Set `page_numbers` to preview only some pages. The numbers start at 1, so `[2]` selects the second page.
 
 {{< tabs "generate_document_preview_of_selected_pages" >}}
 {{< tab "Python" >}}
@@ -158,8 +158,8 @@ def release_page_stream(page_data, page_stream):
 def generate_document_preview_of_selected_pages():
     with Signature("sample.pdf") as signature:
         preview_options = PreviewOptions(create_page_stream, release_page_stream)
-        # Page numbers are 0-based: [1] is the second page
-        preview_options.page_numbers = [1]
+        # Page numbers start at 1: [2] is the second page
+        preview_options.page_numbers = [2]
         signature.generate_preview(preview_options)
 
 if __name__ == "__main__":
@@ -171,11 +171,11 @@ if __name__ == "__main__":
 `sample.pdf` is the sample file used in this example. Click [here](https://docs.groupdocs.com/signature/python-net/_sample_files/developer-guide/basic-usage/generate-document-pages-preview/sample.pdf) to download it.
 
 {{< /tab >}}
-{{< tab "preview_page_1.png" >}}  
+{{< tab "preview_page_2.png" >}}  
 ```text
-Binary file (PNG, 64 KB)
+Binary file (PNG, 62 KB)
 ```
-[Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-document-pages-preview/generate_document_preview_of_selected_pages/preview_page_1.png)
+[Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-document-pages-preview/generate_document_preview_of_selected_pages/preview_page_2.png)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -215,8 +215,8 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "generate-document-preview-with-resolution-outputs.zip" >}}  
 ```text
-preview_page_0_150dpi.jpg (495 KB)
-preview_page_1_150dpi.jpg (425 KB)
+preview_page_1_150dpi.jpg (291 KB)
+preview_page_2_150dpi.jpg (468 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/generate-document-pages-preview/generate_document_preview_with_resolution/generate-document-preview-with-resolution-outputs.zip)
 {{< /tab >}}
@@ -228,7 +228,7 @@ preview_page_1_150dpi.jpg (425 KB)
 
 You may easily run the code above and see the feature in action in our GitHub examples:
 
-* [GroupDocs.Signature for Python examples, plugins, and showcase](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python)
+* [GroupDocs.Signature for Python examples, plugins, and showcase](https://github.com/groupdocs-signature/GroupDocs.Signature-for-Python-via-.NET)
 
 ### Free Online Apps
 

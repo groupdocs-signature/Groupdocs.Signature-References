@@ -1,7 +1,7 @@
 ---
 title: pages property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The collection of document page descriptions."
+description: "The collection of document pages descriptions."
 type: docs
 url: /python-net/groupdocs.signature.domain/documentinfo/pages/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2110
 
 ## pages property
 
-The collection of document page descriptions.
+The collection of document pages descriptions.
 
 ### Definition:
 ```python

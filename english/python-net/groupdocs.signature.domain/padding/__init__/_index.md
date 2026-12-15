@@ -43,6 +43,8 @@ def __init__(self, all):
 ### Example
 
 ```python
+from groupdocs.signature.domain import Padding
+
 # Uniform padding of 5 units on all sides
 margin = Padding(5)
 ```
@@ -68,8 +70,8 @@ def __init__(self, left, right, top, bottom):
 ```python
 from groupdocs.signature.domain import Padding
 
-# Create a padding with right and bottom offsets
-margin = Padding(right=40, bottom=60)
+# Each side given: left, right, top and bottom
+margin = Padding(left=10, right=40, top=10, bottom=60)
 ```
 
 ### See Also

@@ -11,7 +11,9 @@ weight: 2050
 
 ## resolution property
 
-The resolution of the preview images in DPI (dots per inch). The default resolution is 96 DPI.
+The resolution of the preview images in DPI (dots per inch).
+
+Must be greater than 0 unless [`PreviewOptions.Width`](/signature/python-net/groupdocs.signature.options/previewoptions/width/) or [`PreviewOptions.Height`](/signature/python-net/groupdocs.signature.options/previewoptions/height/) is set.
 
 ### Definition:
 ```python

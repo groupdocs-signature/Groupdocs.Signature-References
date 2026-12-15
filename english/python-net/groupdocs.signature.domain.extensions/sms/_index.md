@@ -24,7 +24,6 @@ The SMS type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/sms/equals/#obj) | Determines whether the given SMS object is equal to this instance by comparing all properties. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/sms/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/sms/get_hash_code/) | Returns the VCard hash code. |
 
 ### Properties

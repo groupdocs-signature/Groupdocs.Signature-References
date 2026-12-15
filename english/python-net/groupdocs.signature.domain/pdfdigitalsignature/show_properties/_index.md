@@ -1,7 +1,7 @@
 ---
 title: show_properties property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The flag that forces the signature properties to be shown or hidden; when true, the signature field uses a predefined appearance format (e.g., Digitally signed by {PdfDigitalSignature.contactinfo}…"
+description: "The flag that forces the signature properties to be shown or hidden; when true, the signature field uses a predefined appearance format (e.g., Digitally signed by {PdfDigitalSignature.contact_info}…"
 type: docs
 url: /python-net/groupdocs.signature.domain/pdfdigitalsignature/show_properties/
 is_root: false

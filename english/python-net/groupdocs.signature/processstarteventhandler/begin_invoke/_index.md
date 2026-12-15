@@ -23,5 +23,13 @@ def begin_invoke(self, signature, args, callback, object):
 | callback | `System.AsyncCallback` |  |
 | object | `Any` |  |
 
+### Aliases
+
+These names call `begin_invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `begin_invoke_signature` | `begin_invoke_signature(signature, args, callback, object)` |
+
 ### See Also
 * class [`ProcessStartEventHandler`](/signature/python-net/groupdocs.signature/processstarteventhandler/)

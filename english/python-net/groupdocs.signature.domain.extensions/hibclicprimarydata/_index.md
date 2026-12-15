@@ -23,7 +23,7 @@ The HIBCLICPrimaryData type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibclicprimarydata/clone/) | Gets a copy of this object. |
+| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibclicprimarydata/clone/) | Returns a copy of this object. |
 
 ### Properties
 | Property | Description |

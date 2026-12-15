@@ -14,8 +14,7 @@ weight: 240
 Represents search options for Image signatures.
 
 Learn more:
-- Basic usage of search for Image electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+Image+e-signatures
-- Advanced usage of settings of search for Image electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Advanced+search+for+Image+signatures
+- Basic usage of search for Image electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-image-e-signatures/
 
 The ImageSearchOptions type exposes the following members:
 
@@ -42,6 +41,7 @@ The ImageSearchOptions type exposes the following members:
 ```python
 from groupdocs.signature import Signature
 from groupdocs.signature.options import ImageSearchOptions
+from groupdocs.signature.domain import FileType
 
 def extract_image_signatures():
     with Signature("signed.pdf") as signature:

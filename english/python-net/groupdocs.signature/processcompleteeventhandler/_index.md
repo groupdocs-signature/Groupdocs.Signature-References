@@ -24,11 +24,8 @@ The ProcessCompleteEventHandler type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [begin_invoke](/signature/python-net/groupdocs.signature/processcompleteeventhandler/begin_invoke/#signature-args-callback-object) |  |
-| [begin_invoke_signature](/signature/python-net/groupdocs.signature/processcompleteeventhandler/begin_invoke_signature/) |  |
 | [end_invoke](/signature/python-net/groupdocs.signature/processcompleteeventhandler/end_invoke/#result) |  |
-| [end_invoke_iasync_result](/signature/python-net/groupdocs.signature/processcompleteeventhandler/end_invoke_iasync_result/) |  |
 | [invoke](/signature/python-net/groupdocs.signature/processcompleteeventhandler/invoke/#signature-args) |  |
-| [invoke_signature](/signature/python-net/groupdocs.signature/processcompleteeventhandler/invoke_signature/) |  |
 
 ### See Also
 * module [`groupdocs.signature`](/signature/python-net/groupdocs.signature/)

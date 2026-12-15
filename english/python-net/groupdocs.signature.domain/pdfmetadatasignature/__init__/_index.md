@@ -68,24 +68,5 @@ def __init__(self, name, value, tag):
 | value | `Any` | Value of the metadata signature. |
 | tag | `str` | Prefix tag of the metadata signature. |
 
-### Example
-
-```python
-from groupdocs.signature.domain import PdfMetadataSignature
-
-# Create a metadata signature for the PDF author
-author_sig = PdfMetadataSignature("Author", "Mr. Sherlock Holmes")
-
-# Create a metadata signature for the creation date
-from datetime import datetime
-created_sig = PdfMetadataSignature("CreatedOn", datetime.now())
-
-# Create a metadata signature for a numeric identifier
-id_sig = PdfMetadataSignature("DocumentId", 123456)
-
-# Create a metadata signature for a floating‑point value
-float_sig = PdfMetadataSignature("SignatureId", 123.456)
-```
-
 ### See Also
 * class [`PdfMetadataSignature`](/signature/python-net/groupdocs.signature.domain/pdfmetadatasignature/)

@@ -23,7 +23,7 @@ The HIBCLICSecondaryAdditionalData type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibclicsecondaryadditionaldata/clone/) | Returns a copy of this object. |
+| [clone](/signature/python-net/groupdocs.signature.domain.extensions/hibclicsecondaryadditionaldata/clone/) | Gets a copy of this object. |
 
 ### Properties
 | Property | Description |

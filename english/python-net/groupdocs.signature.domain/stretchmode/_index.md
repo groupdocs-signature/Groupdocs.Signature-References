@@ -5,7 +5,7 @@ description: "StretchMode enum — GroupDocs.Signature for Python via .NET API r
 type: docs
 url: /python-net/groupdocs.signature.domain/stretchmode/
 is_root: false
-weight: 720
+weight: 730
 ---
 
 

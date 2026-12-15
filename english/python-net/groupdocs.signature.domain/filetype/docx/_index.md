@@ -5,7 +5,7 @@ description: "Microsoft Word Open XML Document (.docx) is a well-known format fo
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/docx/
 is_root: false
-weight: 3480
+weight: 3490
 ---
 
 

@@ -23,9 +23,8 @@ The DigitalFormFieldSignature type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [clone](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/clone/) | Clones FormField Signature instance. |
+| [clone](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/clone/) | Clones a FormField signature instance. |
 | [equals](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/equals/#obj) | Determines whether the specified signature object has the same type and equal properties as this instance. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/get_hash_code/) | Returns the hash code for the signature. |
 
 ### Properties
@@ -39,7 +38,7 @@ The DigitalFormFieldSignature type exposes the following members:
 | [left](/signature/python-net/groupdocs.signature.domain/basesignature/left/) | The left position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [modified_on](/signature/python-net/groupdocs.signature.domain/basesignature/modified_on/) | The signature modification date. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [name](/signature/python-net/groupdocs.signature.domain/formfieldsignature/name/) | The unique form field name. (inherited from [`FormFieldSignature`](/signature/python-net/groupdocs.signature.domain/formfieldsignature/)) |
-| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page number where the signature was found. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
+| [page_number](/signature/python-net/groupdocs.signature.domain/basesignature/page_number/) | The page the signature was found on. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_id](/signature/python-net/groupdocs.signature.domain/basesignature/signature_id/) | The unique identifier of the signature, used to modify the signature in the document via update or delete operations. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [signature_type](/signature/python-net/groupdocs.signature.domain/basesignature/signature_type/) | The type of signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |
 | [top](/signature/python-net/groupdocs.signature.domain/basesignature/top/) | The top position of the signature. (inherited from [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/)) |

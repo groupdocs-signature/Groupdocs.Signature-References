@@ -5,7 +5,7 @@ description: "Represents the result of modification of signatures in the documen
 type: docs
 url: /python-net/groupdocs.signature.domain/updateresult/
 is_root: false
-weight: 810
+weight: 820
 ---
 
 

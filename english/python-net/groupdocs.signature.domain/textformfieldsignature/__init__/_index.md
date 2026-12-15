@@ -22,25 +22,6 @@ def __init__(self, name):
 | :- | :- | :- |
 | name | `str` | Name of form field object. |
 
-### Example
-
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import FormFieldSignOptions
-from groupdocs.signature.domain import TextFormFieldSignature
-
-with Signature("sample.pdf") as signature:
-    text_field = TextFormFieldSignature("FieldText", "Value1")
-    options = FormFieldSignOptions(text_field)
-    options.left = 100
-    options.top = 400
-    options.width = 200
-    options.height = 20
-    result = signature.sign("signed_form_field.pdf", options)
-    for field in result.succeeded:
-        print(f"Added form field '{field.name}' with value '{field.value}'")
-```
-
 ## __init__ {#name-text}
 
 Initializes a PdfTextFormFieldSignature with a predefined name.

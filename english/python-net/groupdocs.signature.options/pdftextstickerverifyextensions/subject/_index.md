@@ -11,9 +11,7 @@ weight: 2030
 
 ## subject property
 
-The subject of the sticker to be verified.
-
-Value will not be verified if it equals an empty string or None.
+The subject of the sticker to be verified. The value will not be verified if it equals an empty string or None.
 
 ### Definition:
 ```python

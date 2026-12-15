@@ -24,15 +24,8 @@ The ReleaseSignatureStream type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [begin_invoke](/signature/python-net/groupdocs.signature.options/releasesignaturestream/begin_invoke/#preview_options-signature_stream-callback-object) |  |
-| [begin_invoke_preview_signature_options](/signature/python-net/groupdocs.signature.options/releasesignaturestream/begin_invoke_preview_signature_options/) |  |
-| [begin_invoke_stream](/signature/python-net/groupdocs.signature.options/releasesignaturestream/begin_invoke_stream/) |  |
-| [begin_invoke_streams](/signature/python-net/groupdocs.signature.options/releasesignaturestream/begin_invoke_streams/) |  |
 | [end_invoke](/signature/python-net/groupdocs.signature.options/releasesignaturestream/end_invoke/#result) |  |
-| [end_invoke_iasync_result](/signature/python-net/groupdocs.signature.options/releasesignaturestream/end_invoke_iasync_result/) |  |
 | [invoke](/signature/python-net/groupdocs.signature.options/releasesignaturestream/invoke/#preview_options-signature_stream) |  |
-| [invoke_preview_signature_options](/signature/python-net/groupdocs.signature.options/releasesignaturestream/invoke_preview_signature_options/) |  |
-| [invoke_stream](/signature/python-net/groupdocs.signature.options/releasesignaturestream/invoke_stream/) |  |
-| [invoke_streams](/signature/python-net/groupdocs.signature.options/releasesignaturestream/invoke_streams/) |  |
 
 ### See Also
 * module [`groupdocs.signature.options`](/signature/python-net/groupdocs.signature.options/)

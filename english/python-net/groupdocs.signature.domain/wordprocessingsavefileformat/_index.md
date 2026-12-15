@@ -5,7 +5,7 @@ description: "WordProcessingSaveFileFormat enum — GroupDocs.Signature for Pyth
 type: docs
 url: /python-net/groupdocs.signature.domain/wordprocessingsavefileformat/
 is_root: false
-weight: 850
+weight: 860
 ---
 
 

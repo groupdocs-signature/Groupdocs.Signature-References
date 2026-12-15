@@ -18,25 +18,9 @@ def __init__(self):
     ...
 ```
 
-### Example
-
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import TextVerifyOptions
-
-def verify_text_signature():
-    with Signature("signed.pdf") as signature:
-        options = TextVerifyOptions("John Smith")
-        result = signature.verify(options)
-        print(f"Document is signed by John Smith: {result.is_valid}")
-
-if __name__ == "__main__":
-    verify_text_signature()
-```
-
 ## __init__ {#text}
 
-Initializes a new instance of the TextVerifyOptions with verification text.
+Initializes a new TextVerifyOptions instance with verification text.
 
 ```python
 def __init__(self, text):
@@ -61,7 +45,7 @@ with Signature("signed.pdf") as signature:
 
 ## __init__ {#text-implementation}
 
-Initializes a new TextVerifyOptions instance with the text to verify and the signature implementation type.
+Initializes a new TextVerifyOptions instance with the text to verify and the signature implementation.
 
 ```python
 def __init__(self, text, implementation):
@@ -72,18 +56,6 @@ def __init__(self, text, implementation):
 | :- | :- | :- |
 | text | `str` | Text to be verified. |
 | implementation | `TextSignatureImplementation` | Signature implementation type. |
-
-### Example
-
-```python
-from groupdocs.signature import Signature
-from groupdocs.signature.options import TextVerifyOptions
-
-with Signature("signed.pdf") as signature:
-    options = TextVerifyOptions("John Smith")
-    result = signature.verify(options)
-    print(f"Document is signed by John Smith: {result.is_valid}")
-```
 
 ### See Also
 * class [`TextVerifyOptions`](/signature/python-net/groupdocs.signature.options/textverifyoptions/)

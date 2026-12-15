@@ -5,7 +5,7 @@ description: "TextSignatureImplementation enum — GroupDocs.Signature for Pytho
 type: docs
 url: /python-net/groupdocs.signature.domain/textsignatureimplementation/
 is_root: false
-weight: 780
+weight: 790
 ---
 
 

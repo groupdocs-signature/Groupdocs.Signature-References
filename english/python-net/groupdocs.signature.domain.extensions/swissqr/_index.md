@@ -24,12 +24,12 @@ The SwissQR type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [account](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/account/) | The creditor's account number. |
-| [amount](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/amount/) | The payment amount. Valid values are between 0.01 and 999,999,999.99. |
+| [amount](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/amount/) | The payment amount, with valid values between 0.01 and 999,999,999.99. |
 | [bill_information](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/bill_information/) | The additional structured bill information. The structured bill information. |
 | [creditor](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/creditor/) | The creditor address. |
 | [currency](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/currency/) | The payment currency. |
 | [debtor](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/debtor/) | The debtor address. |
-| [reference](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/reference/) | The creditor payment reference. |
+| [reference](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/reference/) | The creditor payment reference, mandatory for SwissQR IBANs. |
 | [unstructured_message](/signature/python-net/groupdocs.signature.domain.extensions/swissqr/unstructured_message/) | The additional unstructured message. |
 
 ### See Also

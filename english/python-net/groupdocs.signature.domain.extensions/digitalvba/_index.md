@@ -32,7 +32,7 @@ The DigitalVBA type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [certificate_file_path](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/certificate_file_path/) | The digital certificate file path, used only if `CertificateStream` is not specified. |
-| [certificate_stream](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/certificate_stream/) | The digital certificate stream. If this property is specified it is always used instead of CertificateFilePath. |
+| [certificate_stream](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/certificate_stream/) | The digital certificate stream. |
 | [comments](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/comments/) | The signature comments. |
 | [password](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/password/) | The password of the digital certificate. |
 | [sign_only_vba_project](/signature/python-net/groupdocs.signature.domain.extensions/digitalvba/sign_only_vba_project/) | The setting that determines whether only the VBA project is signed. When True, the spreadsheet document itself is not signed; only the VBA project is signed. |

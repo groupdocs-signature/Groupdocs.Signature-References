@@ -5,7 +5,7 @@ description: "vCard File (.vcf) is a digital file format for storing contact inf
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/vcf/
 is_root: false
-weight: 3570
+weight: 3580
 ---
 
 

@@ -20,15 +20,6 @@ def clone(self):
 
 **Returns:** PdfMetadataSignature: Cloned Metadata Signature instance.
 
-### Example
-
-```python
-    from groupdocs.signature.domain import PdfMetadataSignatures
-
-    # Clone a standard metadata signature with a new value
-    author_sig = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
-    ```
-
 ## clone {#value}
 
 Clones a PDF metadata signature instance with the given value.
@@ -52,6 +43,14 @@ from groupdocs.signature.domain import PdfMetadataSignatures
 # Clone an existing metadata signature with a new value
 author_signature = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
 ```
+
+### Aliases
+
+These names call `clone` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `clone_object` | `clone_object(value)` |
 
 ### See Also
 * class [`PdfMetadataSignature`](/signature/python-net/groupdocs.signature.domain/pdfmetadatasignature/)

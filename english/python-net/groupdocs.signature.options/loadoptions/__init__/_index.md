@@ -1,7 +1,7 @@
 ---
 title: __init__ constructor
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Initializes a new instance of LoadOptions class."
+description: "Initializes a new instance of LoadOptions."
 type: docs
 url: /python-net/groupdocs.signature.options/loadoptions/__init__/
 is_root: false
@@ -11,7 +11,7 @@ weight: 10
 
 ## __init__
 
-Initializes a new instance of LoadOptions class.
+Initializes a new instance of LoadOptions.
 
 ```python
 def __init__(self):
@@ -23,12 +23,13 @@ def __init__(self):
 ```python
 from groupdocs.signature.options import LoadOptions
 
+# Create default load options
 load_options = LoadOptions()
 ```
 
 ## __init__ {#file_type}
 
-Initializes a new instance of the [`LoadOptions`](/signature/python-net/groupdocs.signature.options/loadoptions/) class with a specified file type.
+Initializes a new LoadOptions instance with a specified file type.
 
 ```python
 def __init__(self, file_type):

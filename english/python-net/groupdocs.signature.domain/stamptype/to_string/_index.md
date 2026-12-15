@@ -5,7 +5,7 @@ description: "Overridden method serves as conversion to string type."
 type: docs
 url: /python-net/groupdocs.signature.domain/stamptype/to_string/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

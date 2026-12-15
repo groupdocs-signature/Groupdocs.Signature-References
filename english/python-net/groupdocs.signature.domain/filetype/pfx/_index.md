@@ -5,7 +5,7 @@ description: "Personal Information Exchange (.pfx) file password protected file 
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/pfx/
 is_root: false
-weight: 3600
+weight: 3610
 ---
 
 

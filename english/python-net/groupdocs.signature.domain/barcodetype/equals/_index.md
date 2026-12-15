@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** Result of comparison.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_barcode_type` | `equals_barcode_type(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`BarcodeType`](/signature/python-net/groupdocs.signature.domain/barcodetype/)

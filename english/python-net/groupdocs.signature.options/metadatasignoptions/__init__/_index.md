@@ -35,7 +35,7 @@ with Signature("sample.docx") as signature:
 
 ## __init__ {#signatures}
 
-Initializes a new instance of [`MetadataSignOptions`](/signature/python-net/groupdocs.signature.options/metadatasignoptions/) with metadata.
+Initializes a new MetadataSignOptions instance with metadata signatures.
 
 ```python
 def __init__(self, signatures):
@@ -44,22 +44,7 @@ def __init__(self, signatures):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| signatures | `Iterable[MetadataSignature]` | Collection of metadata signatures `MetadataSignature`. |
-
-### Example
-
-```python
-from datetime import datetime
-from groupdocs.signature.options import MetadataSignOptions
-from groupdocs.signature.domain import WordProcessingMetadataSignature
-
-signatures = [
-    WordProcessingMetadataSignature("Author", "Mr. Sherlock Holmes"),
-    WordProcessingMetadataSignature("DateCreated", datetime.now()),
-]
-
-options = MetadataSignOptions(signatures=signatures)
-```
+| signatures | `Iterable[MetadataSignature]` | Collection of metadata signatures. |
 
 ### See Also
 * class [`MetadataSignOptions`](/signature/python-net/groupdocs.signature.options/metadatasignoptions/)

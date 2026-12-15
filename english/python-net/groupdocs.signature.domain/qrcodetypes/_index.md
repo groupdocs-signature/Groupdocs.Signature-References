@@ -5,7 +5,7 @@ description: "The QR code types container."
 type: docs
 url: /python-net/groupdocs.signature.domain/qrcodetypes/
 is_root: false
-weight: 570
+weight: 580
 ---
 
 

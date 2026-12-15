@@ -26,7 +26,7 @@ Types under `groupdocs.signature.domain`.
 | [`Corners`](/signature/python-net/groupdocs.signature.domain/corners/) | Represents corners of a square graphical object. |
 | [`DeleteResult`](/signature/python-net/groupdocs.signature.domain/deleteresult/) | Result of signature(s) deletion from the document. |
 | [`DigitalFormFieldSignature`](/signature/python-net/groupdocs.signature.domain/digitalformfieldsignature/) | The class contains digital signature input form field properties for PDF documents. |
-| [`DigitalSignature`](/signature/python-net/groupdocs.signature.domain/digitalsignature/) | The class contains digital signature properties. |
+| [`DigitalSignature`](/signature/python-net/groupdocs.signature.domain/digitalsignature/) | Represents digital signature properties. |
 | [`DocumentInfo`](/signature/python-net/groupdocs.signature.domain/documentinfo/) | Represents document description properties. |
 | [`DocumentResultSignature`](/signature/python-net/groupdocs.signature.domain/documentresultsignature/) | Represents the result of processing an archive document signing process for a document with newly created signatures. |
 | [`FileType`](/signature/python-net/groupdocs.signature.domain/filetype/) | Represents file type. |
@@ -90,6 +90,7 @@ Types under `groupdocs.signature.domain`.
 | [`PresentationSaveFileFormat`](/signature/python-net/groupdocs.signature.domain/presentationsavefileformat/) |  |
 | [`ProcessStatus`](/signature/python-net/groupdocs.signature.domain/processstatus/) |  |
 | [`ProcessType`](/signature/python-net/groupdocs.signature.domain/processtype/) |  |
+| [`QrCodeTextEncoding`](/signature/python-net/groupdocs.signature.domain/qrcodetextencoding/) |  |
 | [`ShapePosition`](/signature/python-net/groupdocs.signature.domain/shapeposition/) |  |
 | [`SignatureType`](/signature/python-net/groupdocs.signature.domain/signaturetype/) |  |
 | [`SpreadsheetSaveFileFormat`](/signature/python-net/groupdocs.signature.domain/spreadsheetsavefileformat/) |  |

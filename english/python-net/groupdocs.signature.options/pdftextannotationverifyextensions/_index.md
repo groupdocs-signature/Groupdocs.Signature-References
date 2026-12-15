@@ -23,7 +23,7 @@ The PdfTextAnnotationVerifyExtensions type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
-| [contents](/signature/python-net/groupdocs.signature.options/pdftextannotationverifyextensions/contents/) | The contents of the text annotation to be verified; verification is skipped if the value is an empty string or None. |
+| [contents](/signature/python-net/groupdocs.signature.options/pdftextannotationverifyextensions/contents/) | The contents of the text annotation to be verified. |
 | [subject](/signature/python-net/groupdocs.signature.options/pdftextannotationverifyextensions/subject/) | The subject of the text annotation to be verified. |
 | [title](/signature/python-net/groupdocs.signature.options/pdftextannotationverifyextensions/title/) | The title of the text annotation to be verified. Verification is skipped if the title is an empty string or None. |
 

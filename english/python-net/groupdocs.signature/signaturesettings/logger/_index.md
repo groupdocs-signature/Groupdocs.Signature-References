@@ -11,7 +11,7 @@ weight: 2040
 
 ## logger property
 
-The logger implementation used for logging (Errors, Warnings, Traces). [`ILogger`](/signature/python-net/groupdocs.signature.logging/ilogger/).
+The logger implementation used for logging (Errors, Warnings, Traces). [`ILogger`](/signature/python-net/groupdocs.signature.logging/ilogger/)
 
 ### Definition:
 ```python

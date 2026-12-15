@@ -19,10 +19,7 @@ The IDataSerializer type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [deserialize](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/deserialize/#source) |  |
-| [deserialize_file](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/deserialize_file/) |  |
-| [deserialize_string](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/deserialize_string/) |  |
 | [serialize](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/serialize/#data) | Serializes the provided object to a string representation. |
-| [serialize_object](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/serialize_object/) |  |
 
 ### See Also
 * module [`groupdocs.signature.domain.extensions`](/signature/python-net/groupdocs.signature.domain.extensions/)

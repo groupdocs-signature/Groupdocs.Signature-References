@@ -13,8 +13,6 @@ weight: 2010
 
 The property indicates whether the form-field signature was signed with a digital certificate.
 
-It is read‑only.
-
 ### Definition:
 ```python
 @property

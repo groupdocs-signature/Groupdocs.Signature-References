@@ -1,7 +1,7 @@
 ---
 title: opened property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The sticker pop-up window will be opened by default."
+description: "The sticker pop-up window is opened by default when this property is set to True."
 type: docs
 url: /python-net/groupdocs.signature.options.appearances/pdftextstickerappearance/opened/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2030
 
 ## opened property
 
-The sticker pop-up window will be opened by default.
+The sticker pop-up window is opened by default when this property is set to True.
 
 ### Definition:
 ```python

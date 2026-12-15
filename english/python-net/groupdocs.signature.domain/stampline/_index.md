@@ -5,7 +5,7 @@ description: "Specify Stamp line properties."
 type: docs
 url: /python-net/groupdocs.signature.domain/stampline/
 is_root: false
-weight: 680
+weight: 690
 ---
 
 

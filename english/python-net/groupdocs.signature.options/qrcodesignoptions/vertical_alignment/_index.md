@@ -5,7 +5,7 @@ description: "The vertical alignment of the image on a document page."
 type: docs
 url: /python-net/groupdocs.signature.options/qrcodesignoptions/vertical_alignment/
 is_root: false
-weight: 2220
+weight: 2230
 ---
 
 

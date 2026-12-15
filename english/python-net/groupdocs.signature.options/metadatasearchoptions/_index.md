@@ -15,8 +15,7 @@ Represents search options for Metadata signatures.
 
 Provides options to configure searching for metadata signatures in a document.
 
-- Basic usage of search for Metadata electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+Metadata+e-signatures
-- Advanced usage of settings of search for Metadata electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Search+for+built-in+Metadata+signatures
+- Basic usage of search for Metadata electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/search-for-metadata-e-signatures/
 
 The MetadataSearchOptions type exposes the following members:
 

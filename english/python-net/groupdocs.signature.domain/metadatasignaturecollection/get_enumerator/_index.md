@@ -5,7 +5,7 @@ description: "Returns enumerator."
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignaturecollection/get_enumerator/
 is_root: false
-weight: 1120
+weight: 1080
 ---
 
 

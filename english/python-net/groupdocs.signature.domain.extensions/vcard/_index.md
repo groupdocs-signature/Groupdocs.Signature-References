@@ -24,7 +24,6 @@ The VCard type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/vcard/equals/#obj) | Compares VCard properties for equality. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/vcard/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/vcard/get_hash_code/) | Returns the hash code for the VCard. |
 
 ### Properties

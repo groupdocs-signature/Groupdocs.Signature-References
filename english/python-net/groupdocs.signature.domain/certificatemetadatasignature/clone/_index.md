@@ -22,7 +22,7 @@ def clone(self):
 
 ## clone {#value}
 
-Clone Certificate Metadata Signature instance with given value.
+Clones a CertificateMetadataSignature with the specified value.
 
 ```python
 def clone(self, value):
@@ -31,9 +31,26 @@ def clone(self, value):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| value | `Any` | Value for new cloned object. |
+| value | `Any` | Value for the new cloned object. |
 
-**Returns:** CertificateMetadataSignature: Cloned Metadata Signature instance.
+**Returns:** CertificateMetadataSignature: Cloned metadata signature instance.
+
+### Example
+
+```python
+from groupdocs.signature.domain import PdfMetadataSignatures
+
+# Clone an AUTHOR metadata signature with a new value
+author_signature = PdfMetadataSignatures.AUTHOR.clone("Mr. Sherlock Holmes")
+```
+
+### Aliases
+
+These names call `clone` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `clone_object` | `clone_object(value)` |
 
 ### See Also
 * class [`CertificateMetadataSignature`](/signature/python-net/groupdocs.signature.domain/certificatemetadatasignature/)

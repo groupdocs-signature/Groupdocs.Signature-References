@@ -13,7 +13,7 @@ weight: 2230
 
 The vertical alignment of text inside a signature.
 
-Supported only for image signature implementation (see `TextSignatureImplementation` SignatureImplementation property).
+Supported only for Image signature implementation (see `TextSignatureImplementation` `SignatureImplementation` property).
 
 ### Definition:
 ```python

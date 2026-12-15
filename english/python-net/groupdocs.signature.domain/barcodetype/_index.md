@@ -20,8 +20,6 @@ The BarcodeType type exposes the following members:
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain/barcodetype/equals/#other) | Determines whether the specified BarcodeType is equal to the current object. |
 | [equals](/signature/python-net/groupdocs.signature.domain/barcodetype/equals/#obj) | Determines whether the specified object is equal to the current object. |
-| [equals_barcode_type](/signature/python-net/groupdocs.signature.domain/barcodetype/equals_barcode_type/) |  |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/barcodetype/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/barcodetype/get_hash_code/) | Computes a hash code for the BarcodeType. |
 
 ### Properties

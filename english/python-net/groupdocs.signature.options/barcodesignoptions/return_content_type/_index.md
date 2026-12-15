@@ -1,7 +1,7 @@
 ---
 title: return_content_type property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The file type of the returned image content of the Barcode signature when the returncontent property is enabled."
+description: "The file type of the returned image content of the Barcode signature when the return_content property is enabled."
 type: docs
 url: /python-net/groupdocs.signature.options/barcodesignoptions/return_content_type/
 is_root: false

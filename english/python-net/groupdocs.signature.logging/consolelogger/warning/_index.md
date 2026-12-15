@@ -1,17 +1,17 @@
 ---
 title: warning method
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Writes a warning message to the console."
+description: "Writes warning message to the console; warning log messages provide information about unexpected and recoverable events in the application flow."
 type: docs
 url: /python-net/groupdocs.signature.logging/consolelogger/warning/
 is_root: false
-weight: 1070
+weight: 1030
 ---
 
 
 ## warning {#message}
 
-Writes a warning message to the console. Warning log messages provide information about unexpected and recoverable events in the application flow.
+Writes warning message to the console; warning log messages provide information about unexpected and recoverable events in the application flow.
 
 ```python
 def warning(self, message):
@@ -24,7 +24,16 @@ def warning(self, message):
 
 | Raises | Description |
 | :- | :- |
-| `ValueError` | If `message` is None. |
+| `ValueError` | Raised when `message` is None. |
+
+### Aliases
+
+These names call `warning` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `warning_file` | `warning_file(message)` |
+| `warning_string` | `warning_string(message)` |
 
 ### See Also
 * class [`ConsoleLogger`](/signature/python-net/groupdocs.signature.logging/consolelogger/)

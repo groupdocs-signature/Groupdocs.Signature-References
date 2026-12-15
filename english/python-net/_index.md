@@ -6,7 +6,7 @@ type: docs
 url: /python-net/
 is_root: true
 weight: 40
-version: 26.10.0
+version: 26.12.0
 ---
 
 
@@ -17,7 +17,7 @@ version: 26.10.0
 | [`groupdocs.signature.domain`](/signature/python-net/groupdocs.signature.domain/) | Types under `groupdocs.signature.domain`. |
 | [`groupdocs.signature.domain.extensions`](/signature/python-net/groupdocs.signature.domain.extensions/) | Types under `groupdocs.signature.domain.extensions`. |
 | [`groupdocs.signature.logging`](/signature/python-net/groupdocs.signature.logging/) | Logging hooks and listener interfaces. |
-| [`groupdocs.signature.options`](/signature/python-net/groupdocs.signature.options/) | Option classes for configuring conversions and operations. |
+| [`groupdocs.signature.options`](/signature/python-net/groupdocs.signature.options/) | Option classes that configure the API's operations. |
 | [`groupdocs.signature.options.appearances`](/signature/python-net/groupdocs.signature.options.appearances/) | Types under `groupdocs.signature.options.appearances`. |
 
 ### Developer Guide

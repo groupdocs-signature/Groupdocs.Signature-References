@@ -13,10 +13,10 @@ weight: 150
 
 Keeps options to verify a document's digital signature.
 
-Learn more
+Learn more:
 
-- Basic usage of verification for Digital electronic signature by GroupDocs.Signature: [How to eVerification Digital signatures in a document](https://docs.groupdocs.com/display/signaturenet/Verify+Digital+signatures+in+the+document)
-- Advanced usage of settings of verification for Digital electronic signature with GroupDocs.Signature: Advanced usage of eVerification Digital signatures in a document and additional settings
+- Basic usage of verification for digital electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/verify-digital-signatures-in-the-document/
+- Advanced usage of settings of verification for digital electronic signature with GroupDocs.Signature:
 
 The DigitalVerifyOptions type exposes the following members:
 
@@ -39,15 +39,26 @@ The DigitalVerifyOptions type exposes the following members:
 | [location](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/location/) | The signature location to validate. |
 | [password](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/password/) | The password of the digital certificate if required. |
 | [reason](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/reason/) | The reason of the digital signature to validate. |
-| [sign_date_time_from](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/sign_date_time_from/) | The start of the date and time range of the digital signature to validate. A None value will be ignored. |
-| [sign_date_time_to](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/sign_date_time_to/) | The end of the date and time range of the digital signature to validate. A null value will be ignored. |
-| [subject_name](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/subject_name/) | The subject distinguished name of the certificate to validate; verification checks if the signature's subject name contains or equals this case‑sensitive value. |
+| [sign_date_time_from](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/sign_date_time_from/) | The start of the date and time range of the digital signature to validate. Nullable value will be ignored. |
+| [sign_date_time_to](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/sign_date_time_to/) | The upper bound of the date and time range of the digital signature to validate. A null value will be ignored. |
+| [subject_name](/signature/python-net/groupdocs.signature.options/digitalverifyoptions/subject_name/) | The subject distinguished name of the certificate to validate. Value is case‑sensitive; if set, verification checks whether the signature's subject name contains or equals the provided value. |
 | [all_pages](/signature/python-net/groupdocs.signature.options/verifyoptions/all_pages/) | The flag indicating whether each document page should be verified. By default the value is True. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
 | [extensions](/signature/python-net/groupdocs.signature.options/verifyoptions/extensions/) | The additional extensions for alternative signature options verification. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
 | [is_valid](/signature/python-net/groupdocs.signature.options/verifyoptions/is_valid/) | The valid property flag. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
-| [page_number](/signature/python-net/groupdocs.signature.options/verifyoptions/page_number/) | The document page number to be verified; if not set, all pages of the document are verified for the first occurrence (minimum value is 1). (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
+| [page_number](/signature/python-net/groupdocs.signature.options/verifyoptions/page_number/) | The document page number to be verified. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
 | [pages_setup](/signature/python-net/groupdocs.signature.options/verifyoptions/pages_setup/) | The page options to specify pages to be verified. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
 | [shape_position](/signature/python-net/groupdocs.signature.options/verifyoptions/shape_position/) | The shape position in the document layout used for verifying signatures in headers/footers. (inherited from [`VerifyOptions`](/signature/python-net/groupdocs.signature.options/verifyoptions/)) |
+
+### Example
+
+```python
+from groupdocs.signature import Signature
+from groupdocs.signature.options import DigitalVerifyOptions
+
+with Signature("signed.pdf") as signature:
+    result = signature.verify(DigitalVerifyOptions())
+    print(f"Digital signatures valid: {result.is_valid}")
+```
 
 ### See Also
 * module [`groupdocs.signature.options`](/signature/python-net/groupdocs.signature.options/)

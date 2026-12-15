@@ -14,8 +14,7 @@ weight: 1010
 Deletes the specified [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/) from the document.
 
 Learn more:
-- More about how to delete electronic signature from document in C#: <https://docs.groupdocs.com/display/signaturenet/Delete+signatures+from+documents>
-- Advanced use cases of deleting document eSignatures: <https://docs.groupdocs.com/display/signaturenet/Deleting>
+- More about how to delete electronic signature from document: <https://docs.groupdocs.com/signature/python-net/delete-signatures-from-documents/>
 
 ```python
 def delete(self, signature):
@@ -52,8 +51,8 @@ def delete_first_text_signature():
 
 Deletes the provided list of signatures from the document.
 
-- More about how to delete electronic signature from document in C#: [How to delete eSignature from document with GroupDocs.Signature](https://docs.groupdocs.com/display/signaturenet/Delete+signatures+from+documents)
-- Advanced use cases of deleting document eSignatures: [How to delete different types of eSignatures from document in C#](https://docs.groupdocs.com/display/signaturenet/Deleting)
+Learn more:
+- More about how to delete electronic signature from document: <https://docs.groupdocs.com/signature/python-net/delete-signatures-from-documents/>
 
 ```python
 def delete(self, signatures):
@@ -64,7 +63,7 @@ def delete(self, signatures):
 | :- | :- | :- |
 | signatures | `List[BaseSignature]` | List of signatures to remove from the document. |
 
-**Returns:** DeleteResult: Result containing lists of successfully deleted signatures and those that failed.
+**Returns:** DeleteResult: `DeleteResult` with lists of successfully deleted signatures and those that failed.
 
 ### Example
 
@@ -79,17 +78,16 @@ def delete_text_signature():
 
     with Signature("text_signature_deleted.docx") as signature:
         options = TextSearchOptions()
-        options.skip_external = True
+        options.skip_external = True  # ignore document's own text
         signatures = signature.search([options]).signatures
-        print(f"Found {len(signatures)} text signature(s)")
         if not signatures:
             return
 
-        # Delete the first found signature
-        if signature.delete([signatures[0]]):
-            print("Signature deleted successfully")
+        text_sig = signatures[0]
+        if signature.delete([text_sig]):
+            print(f"Deleted text signature '{text_sig.text}' at ({text_sig.left}, {text_sig.top})")
         else:
-            print("Signature could not be deleted")
+            print(f"Text signature '{text_sig.text}' was not deleted")
 ```
 
 ## delete {#signature_type}
@@ -111,17 +109,13 @@ def delete(self, signature_type):
 
 | Raises | Description |
 | :- | :- |
-| `Remarks` | - Learn more: - More about how to delete electronic signature from document in C#: https://docs.groupdocs.com/signature/net/delete+signatures+of+the+certain+type/ - Advanced use cases of deleting document eSignatures: https://docs.groupdocs.com/display/signaturenet/Deleting |
+| `Remarks` | - Learn more: |
 
 ## delete {#signature_types}
 
-Deletes signatures of the specified `SignatureType` list from the document.
+Deletes the signatures of the specified `SignatureType` list from the document.
 
-Only signatures that were added by the `Sign` method and marked as signatures ([`BaseSignature.is_signature`](/signature/python-net/groupdocs.signature.domain/basesignature/is_signature/)) will be removed. Supported signature types are Text, Image, Digital, Barcode, and QR‑Code.
-
-Learn more
-- More about how to delete electronic signature from document in C#: <https://docs.groupdocs.com/signature/net/delete+signatures+of+the+certain+types/>
-- Advanced use cases of deleting document eSignatures: <https://docs.groupdocs.com/display/signaturenet/Deleting>
+Only signatures that were added by the `Sign` method and marked as [`BaseSignature.is_signature`](/signature/python-net/groupdocs.signature.domain/basesignature/is_signature/) are removed. Supported signature types are Text, Image, Digital, Barcode, and QR‑Code.
 
 ```python
 def delete(self, signature_types):
@@ -130,9 +124,39 @@ def delete(self, signature_types):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| signature_types | `List[SignatureType]` | The list of signature types to be removed from the document. |
+| signature_types | `List[SignatureType]` | Iterable of `SignatureType` indicating the signature types to be removed. |
 
-**Returns:** `DeleteResult` with list of successfully deleted signatures and failed ones.
+**Returns:** `DeleteResult` containing lists of successfully deleted signatures and those that failed to delete.
+
+| Raises | Description |
+| :- | :- |
+| `Remarks` | - Learn more: |
+
+### Example
+
+```python
+import shutil
+from groupdocs.signature import Signature
+from groupdocs.signature.options import TextSearchOptions
+
+def delete_text_signature():
+    # Work on a copy because delete() saves changes to the opened document
+    shutil.copy("signed.docx", "text_signature_deleted.docx")
+
+    with Signature("text_signature_deleted.docx") as signature:
+        options = TextSearchOptions()
+        options.skip_external = True  # ignore document's own text
+        signatures = signature.search([options]).signatures
+        print(f"Found {len(signatures)} text signature(s)")
+        if not signatures:
+            return
+
+        text_sig = signatures[0]
+        if signature.delete(text_sig):
+            print(f"Deleted text signature '{text_sig.text}' at ({text_sig.left}, {text_sig.top})")
+        else:
+            print(f"Text signature '{text_sig.text}' was not deleted")
+```
 
 ## delete {#signature_id}
 
@@ -140,8 +164,7 @@ Deletes a signature by its specific signature Id from the document.
 
 Learn more:
 
-- More about how to delete electronic signature from document in C#: https://docs.groupdocs.com/display/signaturenet/Delete+signatures+from+documents
-- Advanced use cases of deleting document eSignatures: https://docs.groupdocs.com/display/signaturenet/Deleting
+- More about how to delete electronic signature from document: https://docs.groupdocs.com/signature/python-net/delete-signatures-from-documents/
 
 ```python
 def delete(self, signature_id):
@@ -159,8 +182,7 @@ def delete(self, signature_id):
 Deletes the specified signatures from the document.
 
 Learn more:
-- More about how to delete electronic signature from document in C#: https://docs.groupdocs.com/display/signaturenet/Delete+signatures+from+documents
-- Advanced use cases of deleting document eSignatures: https://docs.groupdocs.com/display/signaturenet/Deleting
+- More about how to delete electronic signature from document: https://docs.groupdocs.com/signature/python-net/delete-signatures-from-documents/
 
 ```python
 def delete(self, signature_ids):
@@ -198,6 +220,20 @@ def delete_text_signature():
         else:
             print(f"Failed to delete text signature '{text_signature.text}'")
 ```
+
+### Aliases
+
+These names call `delete` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `delete_base_signature` | `delete_base_signature(signature)` |
+| `delete_list` | `delete_list(signatures)`<br>`delete_list(signature_types)`<br>`delete_list(signature_ids)` |
+| `delete_signature_type` | `delete_signature_type(signature_type)` |
+| `delete_file` | `delete_file(signature_id)` |
+| `delete_string` | `delete_string(signature_id)` |
+| `delete_files` | `delete_files(signature_ids)` |
+| `delete_strings` | `delete_strings(signature_ids)` |
 
 ### See Also
 * class [`Signature`](/signature/python-net/groupdocs.signature/signature/)

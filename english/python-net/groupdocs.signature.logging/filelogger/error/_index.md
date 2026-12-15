@@ -1,7 +1,7 @@
 ---
 title: error method
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "Writes an error message to the console."
+description: "Writes an error message to the console, providing information about unrecoverable events in the application flow."
 type: docs
 url: /python-net/groupdocs.signature.logging/filelogger/error/
 is_root: false
@@ -11,9 +11,7 @@ weight: 1010
 
 ## error {#message-ex}
 
-Writes an error message to the console.
-
-Error log messages provide information about unrecoverable events in application flow.
+Writes an error message to the console, providing information about unrecoverable events in the application flow.
 
 ```python
 def error(self, message, ex):
@@ -28,6 +26,15 @@ def error(self, message, ex):
 | Raises | Description |
 | :- | :- |
 | `ValueError` | If `ex` is None. |
+
+### Aliases
+
+These names call `error` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `error_file` | `error_file(message, ex)` |
+| `error_string` | `error_string(message, ex)` |
 
 ### See Also
 * class [`FileLogger`](/signature/python-net/groupdocs.signature.logging/filelogger/)

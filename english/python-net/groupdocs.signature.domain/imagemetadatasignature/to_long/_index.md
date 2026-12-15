@@ -5,7 +5,7 @@ description: "Converts to long."
 type: docs
 url: /python-net/groupdocs.signature.domain/imagemetadatasignature/to_long/
 is_root: false
-weight: 1140
+weight: 1090
 ---
 
 

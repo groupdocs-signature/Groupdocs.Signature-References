@@ -13,8 +13,6 @@ weight: 1010
 
 Writes an error message to the console.
 
-Error log messages provide information about unrecoverable events in application flow.
-
 ```python
 def error(self, message, ex):
     ...
@@ -28,6 +26,15 @@ def error(self, message, ex):
 | Raises | Description |
 | :- | :- |
 | `ValueError` | When `ex` is None. |
+
+### Aliases
+
+These names call `error` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `error_file` | `error_file(message, ex)` |
+| `error_string` | `error_string(message, ex)` |
 
 ### See Also
 * class [`ConsoleLogger`](/signature/python-net/groupdocs.signature.logging/consolelogger/)

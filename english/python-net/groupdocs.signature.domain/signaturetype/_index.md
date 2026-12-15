@@ -5,7 +5,7 @@ description: "SignatureType enum — GroupDocs.Signature for Python via .NET API
 type: docs
 url: /python-net/groupdocs.signature.domain/signaturetype/
 is_root: false
-weight: 630
+weight: 640
 ---
 
 

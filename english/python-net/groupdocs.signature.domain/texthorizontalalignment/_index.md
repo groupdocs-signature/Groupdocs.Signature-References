@@ -5,7 +5,7 @@ description: "TextHorizontalAlignment enum — GroupDocs.Signature for Python vi
 type: docs
 url: /python-net/groupdocs.signature.domain/texthorizontalalignment/
 is_root: false
-weight: 740
+weight: 750
 ---
 
 

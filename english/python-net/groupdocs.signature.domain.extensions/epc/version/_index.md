@@ -1,7 +1,7 @@
 ---
 title: version property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The EPC / SEPA QR-Code version implementation, defaulting to \"002\"."
+description: "The EPC / SEPA QR-Code version implementation."
 type: docs
 url: /python-net/groupdocs.signature.domain.extensions/epc/version/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2110
 
 ## version property
 
-The EPC / SEPA QR-Code version implementation, defaulting to "002".
+The EPC / SEPA QR-Code version implementation. By default this value is set to 002.
 
 ### Definition:
 ```python

@@ -19,7 +19,7 @@ The IResult type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [destin_document_size](/signature/python-net/groupdocs.signature.domain/iresult/destin_document_size/) | The destination document size. |
-| [failed](/signature/python-net/groupdocs.signature.domain/iresult/failed/) | The list of signatures that were not processed. |
+| [failed](/signature/python-net/groupdocs.signature.domain/iresult/failed/) | The list of signatures that were not processed [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/). |
 | [processing_time](/signature/python-net/groupdocs.signature.domain/iresult/processing_time/) | The execution time of the process in milliseconds. |
 | [source_document_size](/signature/python-net/groupdocs.signature.domain/iresult/source_document_size/) | The source document size. |
 | [succeeded](/signature/python-net/groupdocs.signature.domain/iresult/succeeded/) | The list of successfully processed signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/). |

@@ -5,7 +5,7 @@ description: "Represents an instance that keeps results of the verification proc
 type: docs
 url: /python-net/groupdocs.signature.domain/verificationresult/
 is_root: false
-weight: 820
+weight: 830
 ---
 
 
@@ -19,12 +19,12 @@ The VerificationResult type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [destin_document_size](/signature/python-net/groupdocs.signature.domain/verificationresult/destin_document_size/) | The destination document size. For verification this variable always contains zero. |
-| [failed](/signature/python-net/groupdocs.signature.domain/verificationresult/failed/) | The list of signatures that failed the verification process. |
+| [failed](/signature/python-net/groupdocs.signature.domain/verificationresult/failed/) | The list of signatures that were checked and did not meet the verification options; it is filled for PDF documents and empty for other formats. |
 | [is_valid](/signature/python-net/groupdocs.signature.domain/verificationresult/is_valid/) | The verification result; True if the verification process was successful, otherwise False. |
 | [processing_time](/signature/python-net/groupdocs.signature.domain/verificationresult/processing_time/) | The execution time of the process in milliseconds. |
 | [source_document_size](/signature/python-net/groupdocs.signature.domain/verificationresult/source_document_size/) | The source document size in bytes. |
 | [succeeded](/signature/python-net/groupdocs.signature.domain/verificationresult/succeeded/) | The list of successfully verified signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/). |
-| [total_signatures](/signature/python-net/groupdocs.signature.domain/verificationresult/total_signatures/) | The total number of processed signatures. |
+| [total_signatures](/signature/python-net/groupdocs.signature.domain/verificationresult/total_signatures/) | The number of successfully verified signatures, the count of [`VerificationResult.succeeded`](/signature/python-net/groupdocs.signature.domain/verificationresult/succeeded/). |
 
 ### Example
 

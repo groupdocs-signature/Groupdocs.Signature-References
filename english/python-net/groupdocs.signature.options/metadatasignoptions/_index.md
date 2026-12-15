@@ -15,8 +15,7 @@ Represents Metadata signature options.
 
 Learn more
 
-- Basic usage of creating Metadata electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/eSign+document+with+Metadata+signature
-- Advanced usage of settings of Metadata electronic signature with GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Sign+document+with+Metadata+signature+-+advanced
+- Basic usage of creating Metadata electronic signature by GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/esign-document-with-metadata-signature/
 
 The MetadataSignOptions type exposes the following members:
 
@@ -24,18 +23,14 @@ The MetadataSignOptions type exposes the following members:
 | Constructor | Description |
 | :- | :- |
 | [__init__](/signature/python-net/groupdocs.signature.options/metadatasignoptions/__init__/) | Initializes a new instance of the MetadataSignOptions class with default values. |
-| [__init__](/signature/python-net/groupdocs.signature.options/metadatasignoptions/__init__/#signatures) | Initializes a new instance of [`MetadataSignOptions`](/signature/python-net/groupdocs.signature.options/metadatasignoptions/) with metadata. |
+| [__init__](/signature/python-net/groupdocs.signature.options/metadatasignoptions/__init__/#signatures) | Initializes a new MetadataSignOptions instance with metadata signatures. |
 
 ### Methods
 | Method | Description |
 | :- | :- |
 | [add](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add/#metadata_signature) | Add existing MetadataSignature instance to collection. |
 | [add_image_signature](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_image_signature/#id-value) | Creates a new ImageMetadataSignature with the given arguments and adds it to the collection. |
-| [add_image_signature_uint16](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_image_signature_uint16/) |  |
-| [add_metadata_signature](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_metadata_signature/) |  |
 | [add_pdf_signature](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_pdf_signature/#name-value-tag) | Creates a new PdfMetadataSignature with the given arguments and adds it to the collection. |
-| [add_pdf_signature_file](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_pdf_signature_file/) |  |
-| [add_pdf_signature_string](/signature/python-net/groupdocs.signature.options/metadatasignoptions/add_pdf_signature_string/) |  |
 
 ### Properties
 | Property | Description |

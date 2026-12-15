@@ -5,7 +5,7 @@ description: "TextVerticalAlignment enum — GroupDocs.Signature for Python via 
 type: docs
 url: /python-net/groupdocs.signature.domain/textverticalalignment/
 is_root: false
-weight: 790
+weight: 800
 ---
 
 

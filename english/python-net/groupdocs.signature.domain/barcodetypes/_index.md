@@ -94,6 +94,7 @@ The BarcodeTypes type exposes the following members:
 | [GS1_DOT_CODE](/signature/python-net/groupdocs.signature.domain/barcodetypes/gs1_dot_code/) | GS1 DotCode Barcode Type object. |
 | [GS1_AZTEC](/signature/python-net/groupdocs.signature.domain/barcodetypes/gs1_aztec/) | GS1Aztec Barcode Type object. |
 | [GS1_MICRO_PDF417](/signature/python-net/groupdocs.signature.domain/barcodetypes/gs1_micro_pdf417/) | GS1MicroPdf417 Barcode Type object. |
+| [JAPAN_POST](/signature/python-net/groupdocs.signature.domain/barcodetypes/japan_post/) | Japan Post Customer Barcode Type object. |
 | [CODE93](/signature/python-net/groupdocs.signature.domain/barcodetypes/code93/) | Code93 Barcode Type object. |
 
 ### Example

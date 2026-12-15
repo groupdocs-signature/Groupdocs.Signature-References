@@ -22,5 +22,13 @@ def begin_invoke(self, preview_options, callback, object):
 | callback | `System.AsyncCallback` |  |
 | object | `Any` |  |
 
+### Aliases
+
+These names call `begin_invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `begin_invoke_preview_signature_options` | `begin_invoke_preview_signature_options(preview_options, callback, object)` |
+
 ### See Also
 * class [`CreateSignatureStream`](/signature/python-net/groupdocs.signature.options/createsignaturestream/)

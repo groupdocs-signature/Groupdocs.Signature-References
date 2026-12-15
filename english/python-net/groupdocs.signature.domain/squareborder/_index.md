@@ -5,7 +5,7 @@ description: "Represents a border line configuration for a square stamp."
 type: docs
 url: /python-net/groupdocs.signature.domain/squareborder/
 is_root: false
-weight: 660
+weight: 670
 ---
 
 

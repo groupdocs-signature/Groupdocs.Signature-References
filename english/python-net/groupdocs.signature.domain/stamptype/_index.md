@@ -5,7 +5,7 @@ description: "Specifies stamp type properties."
 type: docs
 url: /python-net/groupdocs.signature.domain/stamptype/
 is_root: false
-weight: 700
+weight: 710
 ---
 
 
@@ -20,8 +20,6 @@ The StampType type exposes the following members:
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain/stamptype/equals/#other) | Determines whether the specified stamp type is equal to the current object. |
 | [equals](/signature/python-net/groupdocs.signature.domain/stamptype/equals/#obj) | Determines whether the specified object is equal to the current object. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain/stamptype/equals_object/) |  |
-| [equals_stamp_type](/signature/python-net/groupdocs.signature.domain/stamptype/equals_stamp_type/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain/stamptype/get_hash_code/) | Overridden method serves as a hash function for a particular type. |
 | [to_string](/signature/python-net/groupdocs.signature.domain/stamptype/to_string/) | Overridden method serves as conversion to string type. |
 

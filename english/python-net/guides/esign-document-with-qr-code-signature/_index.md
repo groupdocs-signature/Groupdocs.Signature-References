@@ -48,7 +48,7 @@ from groupdocs.signature.domain import QrCodeTypes
 def sign_with_qr_code_signature():
     with Signature("sample.pdf") as signature:
         # Create QR code signature options with the text to encode
-        options = QrCodeSignOptions("John Smith")
+        options = QrCodeSignOptions("Grace Holloway")
 
         # Set the QR code type
         options.encode_type = QrCodeTypes.QR
@@ -74,7 +74,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "signed_qr_code.pdf" >}}  
 ```text
-Binary file (PDF, 57 KB)
+Binary file (PDF, 113 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/electronic-signature-types/esign-document-with-qr-code-signature/sign_with_qr_code_signature/signed_qr_code.pdf)
 {{< /tab >}}
@@ -135,7 +135,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "signed_qr_code_advanced.pdf" >}}  
 ```text
-Binary file (PDF, 102 KB)
+Binary file (PDF, 158 KB)
 ```
 [Download full output](https://docs.groupdocs.com/signature/python-net/_output_files/developer-guide/basic-usage/electronic-signature-types/esign-document-with-qr-code-signature/sign_with_qr_code_signature_advanced/signed_qr_code_advanced.pdf)
 {{< /tab >}}
@@ -156,6 +156,6 @@ You may easily run the code above and see the feature in action in our GitHub ex
 
 Along with the full-featured Python library, we provide simple but powerful free online apps.
 
-To generate QR codes and/or sign your files with QR codes for free, you can use the [QR Code Generator](https://products.groupdocs.app/signature/generate/qrcode) online app.
+To sign your files with QR codes for free, you can use the [GroupDocs.Signature online apps](https://products.groupdocs.app/signature/family): choose QR code as the signature type.
 
 To sign PDF, Word, Excel, PowerPoint, and other documents you can use the other online apps from the **[GroupDocs.Signature App Product Family](https://products.groupdocs.app/signature/family)**.

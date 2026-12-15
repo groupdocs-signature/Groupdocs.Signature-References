@@ -5,7 +5,7 @@ description: "High compressed archive (.7z) compressing files and folders with a
 type: docs
 url: /python-net/groupdocs.signature.domain/filetype/seven_zip/
 is_root: false
-weight: 3630
+weight: 3640
 ---
 
 

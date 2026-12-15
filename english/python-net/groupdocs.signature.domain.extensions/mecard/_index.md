@@ -24,13 +24,12 @@ The MeCard type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/signature/python-net/groupdocs.signature.domain.extensions/mecard/equals/#obj) | Compares MeCard properties to determine equality. |
-| [equals_object](/signature/python-net/groupdocs.signature.domain.extensions/mecard/equals_object/) |  |
 | [get_hash_code](/signature/python-net/groupdocs.signature.domain.extensions/mecard/get_hash_code/) | Returns the hash code for the MeCard. |
 
 ### Properties
 | Property | Description |
 | :- | :- |
-| [address](/signature/python-net/groupdocs.signature.domain.extensions/mecard/address/) | The home address properties; this property is not initialized by default. |
+| [address](/signature/python-net/groupdocs.signature.domain.extensions/mecard/address/) | The home address properties, not initialized by default. |
 | [alt_phone](/signature/python-net/groupdocs.signature.domain.extensions/mecard/alt_phone/) | The alternative phone number. |
 | [birth_day](/signature/python-net/groupdocs.signature.domain.extensions/mecard/birth_day/) | The contact birthday. |
 | [email](/signature/python-net/groupdocs.signature.domain.extensions/mecard/email/) | The contact email. |

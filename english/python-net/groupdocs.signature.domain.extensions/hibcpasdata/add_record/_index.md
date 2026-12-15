@@ -38,5 +38,16 @@ def add_record(self, record):
 
 **Returns:** Reference to the instance itself.
 
+### Aliases
+
+These names call `add_record` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_record_hibcpas_data_type` | `add_record_hibcpas_data_type(data_type, data)` |
+| `add_record_file` | `add_record_file(data_type, data)` |
+| `add_record_string` | `add_record_string(data_type, data)` |
+| `add_record_hibcpas_record` | `add_record_hibcpas_record(record)` |
+
 ### See Also
 * class [`HIBCPASData`](/signature/python-net/groupdocs.signature.domain.extensions/hibcpasdata/)

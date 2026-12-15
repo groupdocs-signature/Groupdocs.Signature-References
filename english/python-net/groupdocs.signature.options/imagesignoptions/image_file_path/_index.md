@@ -1,7 +1,7 @@
 ---
 title: image_file_path property
 second_title: GroupDocs.Signature for Python via .NET API References
-description: "The file path of the signature image, used only if imagestream is not specified."
+description: "The file path of the signature image, used only if image_stream is not specified."
 type: docs
 url: /python-net/groupdocs.signature.options/imagesignoptions/image_file_path/
 is_root: false

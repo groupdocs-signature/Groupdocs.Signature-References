@@ -11,7 +11,9 @@ weight: 2170
 
 ## signature property
 
-The digital signature properties for the document. For PDF signing, advanced properties can be set using a [`PdfDigitalSignature`](/signature/python-net/groupdocs.signature.domain/pdfdigitalsignature/) instance.
+The digital signature properties for the document.
+
+For signing PDF documents, advanced properties can be set by assigning an instance of [`PdfDigitalSignature`](/signature/python-net/groupdocs.signature.domain/pdfdigitalsignature/) to this property.
 
 ### Definition:
 ```python

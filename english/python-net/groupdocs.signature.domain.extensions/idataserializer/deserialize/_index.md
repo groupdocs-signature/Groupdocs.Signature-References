@@ -20,5 +20,14 @@ def deserialize(self, source):
 | :- | :- | :- |
 | source | `str` |  |
 
+### Aliases
+
+These names call `deserialize` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `deserialize_file` | `deserialize_file(source)` |
+| `deserialize_string` | `deserialize_string(source)` |
+
 ### See Also
 * class [`IDataSerializer`](/signature/python-net/groupdocs.signature.domain.extensions/idataserializer/)

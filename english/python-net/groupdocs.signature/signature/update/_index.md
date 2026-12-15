@@ -5,7 +5,7 @@ description: "Updates passed signature BaseSignature in the document."
 type: docs
 url: /python-net/groupdocs.signature/signature/update/
 is_root: false
-weight: 1240
+weight: 1080
 ---
 
 
@@ -13,8 +13,7 @@ weight: 1240
 
 Updates passed signature BaseSignature in the document.
 
-- More about how to update existing electronic signature properties using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Update+signatures+in+documents
-- More advanced use cases of updating document electronic signatures dependent on signature type: https://docs.groupdocs.com/display/signaturenet/Updating
+- More about how to update existing electronic signature properties using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/update-signatures-in-documents/
 
 ```python
 def update(self, signature):
@@ -52,8 +51,9 @@ with Signature("updated_image_signature.docx") as signature:
 
 Updates passed signatures [`BaseSignature`](/signature/python-net/groupdocs.signature.domain/basesignature/) in the document.
 
-- More about how to update existing electronic signature properties using GroupDocs.Signature: https://docs.groupdocs.com/display/signaturenet/Update+signatures+in+documents
-- More advanced use cases of updating document electronic signatures dependent on signature type: https://docs.groupdocs.com/display/signaturenet/Updating
+Learn more
+
+- More about how to update existing electronic signature properties using GroupDocs.Signature: https://docs.groupdocs.com/signature/python-net/update-signatures-in-documents/
 
 ```python
 def update(self, signatures):
@@ -73,23 +73,36 @@ import shutil
 from groupdocs.signature import Signature
 from groupdocs.signature.options import BarcodeSearchOptions
 
-def update_barcode_signature():
-    # update() saves changes to the opened document, so work on a copy
-    shutil.copy("signed.docx", "updated_barcode_signature.docx")
-    with Signature("updated_barcode_signature.docx") as signature:
+def update_first_barcode_signature():
+    # Work on a copy to preserve the original document
+    shutil.copy("signed.docx", "updated_signature.docx")
+
+    with Signature("updated_signature.docx") as signature:
         options = BarcodeSearchOptions()
         options.skip_external = True
-        signatures = signature.search([options]).signatures
-        if not signatures:
+        result = signature.search([options])
+        if not result.signatures:
             return
-        barcode = signatures[0]
+
+        barcode = result.signatures[0]
+        # Modify properties
         barcode.left = 60
         barcode.top = 700
         barcode.width = 320
         barcode.height = 80
+
         if signature.update(barcode):
             print(f"Barcode '{barcode.text}' moved to ({barcode.left}, {barcode.top})")
 ```
+
+### Aliases
+
+These names call `update` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `update_base_signature` | `update_base_signature(signature)` |
+| `update_list` | `update_list(signatures)` |
 
 ### See Also
 * class [`Signature`](/signature/python-net/groupdocs.signature/signature/)

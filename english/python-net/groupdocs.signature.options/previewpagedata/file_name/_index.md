@@ -11,9 +11,7 @@ weight: 2010
 
 ## file_name property
 
-The name of a file which is being processed in order to get page previews.
-
-In case of nameless stream processing it equals 'fromstream'.
+The name of a file which is being processed in order to get page previews. In case of nameless stream processing it equals 'fromstream'.
 
 ### Definition:
 ```python

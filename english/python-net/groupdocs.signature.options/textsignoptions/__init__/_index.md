@@ -34,10 +34,15 @@ def __init__(self, text):
 ### Example
 
 ```python
+from groupdocs.signature import Signature
 from groupdocs.signature.options import TextSignOptions
 
-# Create a text signature option with the desired signature text
-options = TextSignOptions("John Smith")
+with Signature("sample.pdf") as signature:
+    options = TextSignOptions("John Smith")
+    options.left = 100
+    options.top = 100
+    result = signature.sign("signed_sample.pdf", options)
+    print(f"Signatures added: {len(result.succeeded)}")
 ```
 
 ### See Also

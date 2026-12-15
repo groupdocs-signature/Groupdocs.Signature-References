@@ -13,6 +13,8 @@ weight: 2020
 
 The page number.
 
+Page numbers start at 1 (the first page is 1), like the other page numbers of the API.
+
 ### Definition:
 ```python
 @property

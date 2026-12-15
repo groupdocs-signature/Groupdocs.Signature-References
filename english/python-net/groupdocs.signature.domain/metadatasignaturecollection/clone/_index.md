@@ -5,7 +5,7 @@ description: "Clones Metadata Signature Collection class with Metadata Signature
 type: docs
 url: /python-net/groupdocs.signature.domain/metadatasignaturecollection/clone/
 is_root: false
-weight: 1070
+weight: 1050
 ---
 
 
@@ -18,7 +18,7 @@ def clone(self):
     ...
 ```
 
-**Returns:** Returns a copied instance with cloned Signature Items.
+**Returns:** Returns copied instance with cloned Signature Items
 
 ### See Also
 * class [`MetadataSignatureCollection`](/signature/python-net/groupdocs.signature.domain/metadatasignaturecollection/)

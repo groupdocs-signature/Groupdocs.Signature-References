@@ -1,0 +1,32 @@
+---
+title: sign_started event
+second_title: GroupDocs.Signature for Python via .NET API References
+description: "Occurs when document signing process started."
+type: docs
+url: /python-net/groupdocs.signature/signature/sign_started/
+is_root: false
+weight: 4060
+---
+
+
+## sign_started event
+
+Occurs when document signing process started.
+
+### Definition:
+```python
+signature.sign_started += handler    # subscribe handler(sender, args)
+signature.sign_started -= handler    # remove the last subscription of handler
+signature.sign_started.clear()       # remove every handler added from Python
+```
+
+### Handler arguments
+| Argument | Description |
+| :- | :- |
+| `sender` | The object that raised the event. |
+| `args` | [`ProcessStartEventArgs`](/signature/python-net/groupdocs.signature/processstarteventargs/) |
+
+The handler runs on the thread that raises the event, which can be an engine worker thread. An exception it raises there is printed to stderr and ignored; on the calling thread it reaches the engine, as in .NET.
+
+### See Also
+* class [`Signature`](/signature/python-net/groupdocs.signature/signature/)

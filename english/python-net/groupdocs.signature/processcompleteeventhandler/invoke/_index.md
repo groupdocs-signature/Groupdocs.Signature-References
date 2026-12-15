@@ -5,7 +5,7 @@ description: "ProcessCompleteEventHandler.invoke method — GroupDocs.Signature 
 type: docs
 url: /python-net/groupdocs.signature/processcompleteeventhandler/invoke/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 
@@ -20,6 +20,14 @@ def invoke(self, signature, args):
 | :- | :- | :- |
 | signature | `Signature` |  |
 | args | `ProcessCompleteEventArgs` |  |
+
+### Aliases
+
+These names call `invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `invoke_signature` | `invoke_signature(signature, args)` |
 
 ### See Also
 * class [`ProcessCompleteEventHandler`](/signature/python-net/groupdocs.signature/processcompleteeventhandler/)
