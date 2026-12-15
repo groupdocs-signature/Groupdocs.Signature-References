@@ -12,8 +12,8 @@ lead: "Sign and verify with digital, barcode, QR-code, text, image, and stamp si
 
 platforms:
   - name: ".NET"
-    version: "26.9.0"
-    versionUrl: "https://www.nuget.org/packages/groupdocs.signature/26.9.0"
+    version: "26.12.0"
+    versionUrl: "https://www.nuget.org/packages/groupdocs.signature/26.12.0"
     key: net
     ref: "/net/"
     install: "dotnet add package GroupDocs.Signature"
